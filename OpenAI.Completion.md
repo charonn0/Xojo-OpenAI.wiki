@@ -12,6 +12,10 @@ This class represents an API text completion response.
 ## Methods
 * [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
 
+## Properties
+* [Created As Date](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Created)
+* [ResultCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultCount)
+
 ## Shared methods
 * [Create](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion.Create)
 * [Edit](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion.Edit)
