@@ -14,7 +14,7 @@
 
 * [Examples](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples)
   * Text
-    * [Correct natural language](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#translate-text)
+    * [Correct natural language](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#correct-text)
     * [Translate natural language](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#translate-text)
     * [Explain source code](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#explain-source-code)
   * Images
