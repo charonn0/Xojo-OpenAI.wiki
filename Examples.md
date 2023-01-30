@@ -19,3 +19,23 @@ This example asks the AI to translate an English sentence into French.
   Dim result As OpenAI.Response = OpenAI.Completion.Create(instruction + prompt)
   Dim translation As String = result.GetResult(0)
 ```
+
+## Explain source code
+This example asks the AI to explain a snippet of Python source code.
+
+```realbasic
+  OpenAI.APIKey = "YOUR API KEY"
+  Dim instruction As String = """""""" + EndOfLine.UNIX + "Here's what the above class is doing:" + EndOfLine.UNIX + "1." + EndOfLine.UNIX + EndOfLine.UNIX
+  Dim prompt As String = "print('Hello, world!')" + EndOfLine.UNIX + EndOfLine.UNIX
+  Dim result As OpenAI.Response = OpenAI.Completion.Create(prompt + instruction, 1, OpenAI.Model.GetByName("code-davinci-002"))
+  Dim explanation As String = result.GetResult(0)
+```
+
+## Generate picture
+This example asks the AI to generate a picture from a natural language prompt.
+
+```realbasic
+  OpenAI.APIKey = "YOUR API KEY"
+  Dim result As OpenAI.Response = OpenAI.Image.Generate("A rodent of unusual size")
+  Dim p As Picture = result.GetResult(0)
+```
