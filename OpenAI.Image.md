@@ -1,0 +1,22 @@
+# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).Image
+
+## Class Declaration
+```realbasic
+ Protected Class Image
+ Inherits OpenAI.Response
+```
+
+## Remarks
+This class represents an API image response.
+
+## Methods
+* [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
+
+## Properties
+* [Created As Date](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Created)
+* [ResultCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultCount)
+
+## Shared methods
+* [CreateVariation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.CreateVariation)
+* [Edit](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.Edit)
+* [Generate](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.Generate)
