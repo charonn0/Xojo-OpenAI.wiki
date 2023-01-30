@@ -44,7 +44,7 @@ To enable CURLMBS, ensure the MBS IDE plugin is installed and then set `OpenAI.U
 If both `USE_RBLIBCURL` and `USE_MBS` are `True` then `USE_RBLIBCURL` takes precedence.
 
 ## Examples
-* [Correct natural language](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples/translate-text)
-* [Translate natural language](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples/translate-text)
-* [Explain source code](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples/explain-source-code)
-* [Generate picture](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples/generate-picture)
+* [Correct natural language](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#correct-text)
+* [Translate natural language](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#translate-text)
+* [Explain source code](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#explain-source-code)
+* [Generate picture](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#generate-picture)
