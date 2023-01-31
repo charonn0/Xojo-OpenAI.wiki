@@ -48,7 +48,7 @@ This example creates a new [OpenAI.Request](https://github.com/charonn0/Xojo-Ope
   Dim request As New OpenAI.Request
   request.Model = OpenAI.Model.Lookup("text-davinci-003")
   request.MaxTokens = 60
-  request.Prompt = "What is the airspeed velocity of an unladed European swallow?"
+  request.Prompt = "What is the airspeed velocity of an unladen European swallow?"
   Dim result As OpenAI.Response = OpenAI.Completion.Create(request)
   Dim choices() As String
   For i As Integer = 0 To result.ResultCount - 1
