@@ -1,0 +1,9 @@
+# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[Response](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response).Created
+
+## Property declaration
+```realbasic
+ Dim Created As Date ' read only
+```
+
+## Remarks
+This property contains the data/time when this response was generated.
