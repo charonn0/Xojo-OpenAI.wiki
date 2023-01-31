@@ -10,8 +10,7 @@ This class represents an AI model.
 
 ## Shared Methods
 * [Count](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Count)
-* [GetByIndex](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.GetByIndex)
-* [GetByName](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.GetByName)
+* [Lookup](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Lookup)
 
 ## Properties
 * [AllowCreate As Boolean](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.AllowCreate)

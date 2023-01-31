@@ -27,7 +27,7 @@ This example asks the AI to explain a snippet of Python source code.
   OpenAI.APIKey = "YOUR API KEY"
   Dim instruction As String = """""""" + EndOfLine.UNIX + "Here's what the above class is doing:" + EndOfLine.UNIX + "1." + EndOfLine.UNIX + EndOfLine.UNIX
   Dim prompt As String = "print('Hello, world!')" + EndOfLine.UNIX + EndOfLine.UNIX
-  Dim result As OpenAI.Response = OpenAI.Completion.Create(prompt + instruction, 1, OpenAI.Model.GetByName("code-davinci-002"))
+  Dim result As OpenAI.Response = OpenAI.Completion.Create(prompt + instruction, 1, OpenAI.Model.Lookup("code-davinci-002"))
   Dim explanation As String = result.GetResult(0)
 ```
 
@@ -46,7 +46,7 @@ This example creates a new [OpenAI.Request](https://github.com/charonn0/Xojo-Ope
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
   Dim request As New OpenAI.Request
-  request.Model = OpenAI.Model.GetByName("text-davinci-003")
+  request.Model = OpenAI.Model.Lookup("text-davinci-003")
   request.MaxTokens = 60
   request.Prompt = "What is the airspeed velocity of an unladed European swallow?"
   Dim result As OpenAI.Response = OpenAI.Completion.Create(request)

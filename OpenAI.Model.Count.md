@@ -9,5 +9,4 @@
 Returns the number of `Models` returned from the API.
 
 ## See also
-* [Model.GetByIndex](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.GetByIndex)
-* [Model.GetByName](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.GetByName)
+* [Model.Lookup](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Lookup)
