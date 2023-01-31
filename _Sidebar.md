@@ -5,8 +5,8 @@
     * [Response](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response)
       * [Completion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion)
       * [File](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File)
-      * [Image](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image)
       * [FineTune](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune)
+      * [Image](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image)
       * [Moderation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Moderation)
     * [Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request)
 
