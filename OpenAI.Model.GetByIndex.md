@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Index|Integer|The index of the `Model` to retrieve.|
+|Index|Integer|The index of the `Model` to retrieve. If the index is invalid then an `OutOfBoundsException` will be raised.|
 
 ## Return value
 An instance of `OpenAI.Model` representing the requested AI model.
