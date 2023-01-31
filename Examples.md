@@ -39,3 +39,19 @@ This example asks the AI to generate a picture from a natural language prompt.
   Dim result As OpenAI.Response = OpenAI.Image.Generate("A rodent of unusual size")
   Dim p As Picture = result.GetResult(0)
 ```
+
+## Sending a custom request
+This example creates a new OpenAI.Request object and uses it to set the parameters of a custom request.
+
+```realbasic
+  OpenAI.APIKey = "YOUR API KEY"
+  Dim request As New OpenAI.Request
+  request.Model = OpenAI.Model.GetByName("text-davinci-003")
+  request.MaxTokens = 60
+  request.Prompt = "What is the airspeed velocity of an unladed European swallow?"
+  Dim result As OpenAI.Response = OpenAI.Completion.Create(request)
+  Dim choices() As String
+  For i As Integer = 0 To result.ResultCount - 1
+    choices.Append(result.GetResult(i).Trim)
+  Next
+```
