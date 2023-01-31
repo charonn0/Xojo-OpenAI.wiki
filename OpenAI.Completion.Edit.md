@@ -13,7 +13,7 @@
 |----|----|-------|
 |Request|[Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request)|An OpenAI request object.|
 
-#### `Edit( As String, As String, ResultCount As Integer = 1, Model As OpenAI.Model = Nil)`
+#### `Edit(String, String, Integer, OpenAI.Model)`
 
 |Name|Type|Comment|
 |----|----|-------|
