@@ -17,7 +17,7 @@ This class represents an API Request.
 * [BestOf As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.BestOf)
 * [ClassificationBetas As JSONItem](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.ClassificationBetas)
 * [ClassificationNClasses As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.ClassificationNClasses)
-* [ClassificationPositiveClass As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.ClassificationNClasses)
+* [ClassificationPositiveClass As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.ClassificationPositiveClass)
 * [Echo As Boolean](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.Echo)
 * [FineTuneID As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.FineTuneID)
 * [FrequencyPenalty As Single](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.FrequencyPenalty)
