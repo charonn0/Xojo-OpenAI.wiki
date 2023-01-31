@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-If the request has text input besides the `Prompt`, set it here.
+If the request has a "input" parameter, set it here.
