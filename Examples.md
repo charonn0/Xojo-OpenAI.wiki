@@ -52,6 +52,6 @@ This example creates a new [OpenAI.Request](https://github.com/charonn0/Xojo-Ope
   Dim result As OpenAI.Response = OpenAI.Completion.Create(request)
   Dim choices() As String
   For i As Integer = 0 To result.ResultCount - 1
-    choices.Append(result.GetResult(i).Trim)
+    choices.Append(result.GetResult(i))
   Next
 ```
