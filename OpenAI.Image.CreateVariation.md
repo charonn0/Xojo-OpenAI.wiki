@@ -18,7 +18,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Prompt|Picture|A `Picture` object for the AI to modify.|
-|Size|String|Optional. One of: `"1024x1024`, `512x512`, or `256x256`|
+|Size|String|Optional. One of: `"1024x1024"`, `"512x512"`, or `"256x256"`|
 |AsURL|Boolean|Optional. If `True` then a URL to the resulting picture is returned instead of the picture itself.|
 
 ## Return value
