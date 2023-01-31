@@ -41,7 +41,7 @@ This example asks the AI to generate a picture from a natural language prompt.
 ```
 
 ## Sending a custom request
-This example creates a new OpenAI.Request object and uses it to set the parameters of a custom request.
+This example creates a new [OpenAI.Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request) object and uses it to set the parameters of a custom request.
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
