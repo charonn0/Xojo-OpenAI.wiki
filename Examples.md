@@ -40,6 +40,19 @@ This example asks the AI to generate a picture from a natural language prompt.
   Dim p As Picture = result.GetResult(0)
 ```
 
+## Check text for offensive content
+This example asks the AI to check a comment for offensive content.
+
+```realbasic
+Dim result As OpenAI.Response = OpenAI.Moderation.Create("I will kill that bitch")
+Dim response As JSONItem = result.GetResult(0)
+If response.Value("flagged") = True Then
+  Dim categories As JSONItem = response.Value("categories")
+  Dim scores As JSONItem = response.Value("category_scores")
+  ' etc
+End If
+```
+
 ## Sending a custom request
 This example creates a new [OpenAI.Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request) object and uses it to set the parameters of a custom request.
 
