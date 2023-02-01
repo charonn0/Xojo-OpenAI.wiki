@@ -44,13 +44,14 @@ This example asks the AI to generate a picture from a natural language prompt.
 This example asks the AI to check a comment for offensive content.
 
 ```realbasic
-Dim result As OpenAI.Response = OpenAI.Moderation.Create("I will kill that bitch")
-Dim response As JSONItem = result.GetResult(0)
-If response.Value("flagged") = True Then
-  Dim categories As JSONItem = response.Value("categories")
-  Dim scores As JSONItem = response.Value("category_scores")
-  ' etc
-End If
+  OpenAI.APIKey = "YOUR API KEY"
+  Dim result As OpenAI.Response = OpenAI.Moderation.Create("I will kill that bitch")
+  Dim response As JSONItem = result.GetResult(0)
+  If response.Value("flagged") = True Then
+    Dim categories As JSONItem = response.Value("categories")
+    Dim scores As JSONItem = response.Value("category_scores")
+    ' etc
+  End If
 ```
 
 ## Sending a custom request
