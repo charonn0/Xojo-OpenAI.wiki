@@ -1,4 +1,4 @@
-# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[Moderation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune).List
+# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[FineTune](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune).List
 
 ## Method signature
 ```realbasic
