@@ -21,6 +21,9 @@ Contains all methods, properties, classes, etc. relating to OpenAI.
   * [Moderation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Moderation)
 * [Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request)
 
+## Enumerations
+* [ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ResultType)
+
 ## Properties
 
 * [APIKey As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.APIKey)
