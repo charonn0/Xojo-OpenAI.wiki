@@ -12,6 +12,7 @@ This class represents an API file response.
 ## Methods
 * [Delete](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Delete)
 * [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
+* [ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultType)
 
 ## Properties
 * [Bytes As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Bytes)
