@@ -17,14 +17,17 @@
 
 |Name|Type|Comment|
 |----|----|-------|
-|Original|Picture|A `Picture` object for the AI to modify.|
+|Original|Picture|A `Picture` to edit. Must less than 4MB and square.|
 |Prompt|String|A description of the edits to be made.|
-|Mask|Picture|A `Picture` object masking the parts of the `Original` to modify.|
+|Mask|Picture|A `Picture` of the same dimensions as the `Original` whose fully transparent areas (e.g. where alpha is zero) indicates where the `Original` should be edited. May be `Nil`.|
 |Size|String|Optional. One of: `"1024x1024"`, `"512x512"`, or `"256x256"`|
 |AsURL|Boolean|Optional. If `True` then a URL to the resulting picture is returned instead of the picture itself.|
 
 ## Return value
 Returns a new instance of `OpenAI.Image` containing the response to the query.
+
+## Remarks
+If `Mask` is `Nil` then the `Original` must have transparency,
 
 ## See also
 * [Image.CreateVariation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.CreateVariation)
