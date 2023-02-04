@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class represents an API image response.
+This class represents an API image response. Refer to the OpenAI documentation on the [`/v1/images/generations`](https://beta.openai.com/docs/api-reference/images/create) and [`/v1/images/edits`](https://beta.openai.com/docs/api-reference/images/create-edit) endpoints for further details.
 
 ## Methods
 * [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
