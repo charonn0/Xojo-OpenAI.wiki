@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class represents an API fine tuning response.
+This class represents an API fine tuning response. Refer to the OpenAI documentation on the [`/v1/fine-tunes`](https://beta.openai.com/docs/api-reference/fine-tunes) endpoint for further details.
 
 ## Methods
 * [Cancel](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune.Cancel)
