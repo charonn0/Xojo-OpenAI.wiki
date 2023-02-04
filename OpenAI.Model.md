@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class represents an AI model.
+This class represents an AI model. Refer to the OpenAI documentation on the [`/v1/models`](https://beta.openai.com/docs/api-reference/models) endpoint for further details.
 
 ## Shared Methods
 * [Count](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Count)
