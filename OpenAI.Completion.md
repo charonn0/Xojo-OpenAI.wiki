@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class represents an API text completion response.
+This class represents an API text completion or edit response. Refer to the OpenAI documentation on the [`/v1/completions`](https://beta.openai.com/docs/api-reference/completions) and [`/v1/edits`](https://beta.openai.com/docs/api-reference/edits) endpoints for further details.
 
 ## Methods
 * [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
