@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class represents an API content moderation response.
+This class represents an API content moderation response. Refer to the OpenAI documentation on the [`/v1/moderations`](https://beta.openai.com/docs/api-reference/moderations) endpoint for further details.
 
 ## Methods
 * [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
