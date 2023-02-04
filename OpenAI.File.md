@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class represents an API file response.
+This class represents an API file response. Refer to the OpenAI documentation on the [`/v1/files`](https://beta.openai.com/docs/api-reference/files) endpoint for further details.
 
 ## Methods
 * [Delete](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Delete)
