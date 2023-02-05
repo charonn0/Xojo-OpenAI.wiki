@@ -12,11 +12,11 @@ Contains all methods, properties, classes, etc. relating to OpenAI.
 ## Classes
 
 * [Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model)
+  * [FineTune](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune)
 * [OpenAIException](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.OpenAIException)
 * [Response](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response)
   * [Completion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion)
   * [File](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File)
-  * [FineTune](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune)
   * [Image](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image)
   * [Moderation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Moderation)
 * [Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request)
@@ -27,3 +27,9 @@ Contains all methods, properties, classes, etc. relating to OpenAI.
 ## Properties
 
 * [APIKey As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.APIKey)
+
+## Constants
+* `Private Const OPENAI_URL = "https://api.openai.com"`: The base URL of the OpenAI API
+* `Private Const USER_AGENT_STRING = "Xojo-OpenAI/0.1"`: The HTTP User-Agent string to use when making requests
+* `Private Const USE_MBS = False`: If `True`, the [MBS libcurl plugin](https://www.monkeybreadsoftware.net/class-curlmbs.shtml) is enabled.
+* `Private Const USE_RBLIBCURL = False`: If `True`, the [RB-libcURL](https://github.com/charonn0/RB-libcURL) wrapper is enabled (overrides `USE_MBS`).
