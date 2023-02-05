@@ -1,4 +1,4 @@
-# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[FineTuneData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model).RemoveLine
+# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[FineTuneData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneData).RemoveLine
 
 ## Method signature
 ```realbasic
