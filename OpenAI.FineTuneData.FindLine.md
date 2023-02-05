@@ -16,4 +16,4 @@
 The index of the first/next line that matches the search parameters. If the `Prompt` or the `Completion` are the empty string then the other parameter is used exclusively (both cannot be empty.)
 
 ## See also
-* [FineTuneData.FindLine](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneData.FindLine)
+* [FineTuneData.GetLine](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneData.GetLine)
