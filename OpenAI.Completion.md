@@ -21,3 +21,4 @@ This class represents an API text completion or edit response. Refer to the Open
 ## Shared methods
 * [Create](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion.Create)
 * [Edit](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion.Edit)
+* [IsValid](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion.IsValid)
