@@ -21,3 +21,6 @@
 
 ## Return value
 Returns a new instance of `OpenAI.FineTune`.
+
+## See also
+* [FineTune.Count](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune.Count)
