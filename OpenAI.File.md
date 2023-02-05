@@ -17,7 +17,6 @@ This class represents an API file response. Refer to the OpenAI documentation on
 ## Properties
 * [Bytes As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Bytes)
 * [Created As Date](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Created)
-* [CreatedAt As Date](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.CreatedAt)
 * [ID As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.ID)
 * [Name As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Name)
 * [Purpose As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Purpose)
@@ -25,6 +24,7 @@ This class represents an API file response. Refer to the OpenAI documentation on
 * [Type As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Type)
 
 ## Shared methods
+* [Count](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Count)
 * [Create](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Create)
-* [List](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.List)
-* [Open](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Open)
+* [IsValid](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.IsValid)
+* [Lookup](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Lookup)
