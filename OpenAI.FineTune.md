@@ -22,4 +22,5 @@ This class represents a fine-tuned version of one of the base AI models. Refer t
 ## Shared methods
 * [Count](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune.Count)
 * [Create](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune.Create)
+* [IsValid](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune.IsValid)
 * [Lookup](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune.Lookup)
