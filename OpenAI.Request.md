@@ -6,7 +6,21 @@
 ```
 
 ## Remarks
-This class represents an API Request.
+This class represents an API Request. Set the appropriate properties of this class to build your `Request`, then pass it to the factory method that corresponds to the API endpoint you want to make the request of.
+
+Most properties are not valid for all endpoints. Refer to the [OpenAI documentation](https://platform.openai.com/docs/api-reference/introduction) for the endpoint you're interacting with to determine which properties are mandatory, which are optional, and which are invalid. If a `Request` has invalid properties set then an exception will be raised when it gets rejected by the endpoint.
+
+## Example
+
+```realbasic
+  OpenAI.APIKey = "YOUR API KEY"
+  Dim request As New OpenAI.Request
+  request.Model = OpenAI.Model.Lookup("text-davinci-003")
+  request.MaxTokens = 60
+  request.Prompt = "What is the airspeed velocity of an unladen European swallow?"
+  Dim result As OpenAI.Response = OpenAI.Completion.Create(request)
+  Dim answer As String = result.GetResult()
+```
 
 ## Methods
 * [Constructor](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.Constructor)
