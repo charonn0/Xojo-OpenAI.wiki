@@ -50,7 +50,7 @@ Most properties are not valid for all endpoints. Refer to the [OpenAI documentat
 * [PresencePenalty As Single](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.PresencePenalty)
 * [Prompt As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.Prompt)
 * [PromptLossWeight As Single](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.PromptLossWeight)
-* [Purpose As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.Prompt)
+* [Purpose As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.Purpose)
 * [ResultsAsURL As Boolean](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.ResultsAsURL)
 * [Size As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.Size)
 * [SourceImage As Picture](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.SourceImage)
