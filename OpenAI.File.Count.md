@@ -2,7 +2,7 @@
 
 ## Method signature
 ```realbasic
-   Shared Function Count(Refresh As Boolean = False) As Integer
+ Shared Function Count(Refresh As Boolean = False) As Integer
 ```
 
 ## Parameters
@@ -12,3 +12,6 @@
 
 ## Remarks
 Returns the number of files that belong to the user's organization.
+
+## See also
+* [File.Lookup](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Lookup)
