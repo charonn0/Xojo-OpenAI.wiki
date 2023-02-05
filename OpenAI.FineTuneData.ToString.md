@@ -1,4 +1,4 @@
-# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[FineTuneData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model).ToString
+# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[FineTuneData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneData).ToString
 
 ## Method signature
 ```realbasic
