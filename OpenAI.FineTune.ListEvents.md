@@ -9,4 +9,4 @@
 A JSONItem containing the response.
 
 ## Remarks
-TBD.
+Returns the list of events from a running fine-tune job.
