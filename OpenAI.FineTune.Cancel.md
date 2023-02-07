@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-TBD.
+Cancels the fine-tune job if it has not yet completed.
