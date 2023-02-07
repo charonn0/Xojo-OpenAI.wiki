@@ -11,6 +11,7 @@ This class represents an AI model. Refer to the OpenAI documentation on the [`/v
 ## Shared Methods
 * [Count](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Count)
 * [Lookup](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Lookup)
+* [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.ToString)
 
 ## Properties
 * [AllowCreate As Boolean](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.AllowCreate)
