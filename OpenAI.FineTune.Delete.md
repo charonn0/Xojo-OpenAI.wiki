@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-TBD.
+Deletes the fine-tuned model.
