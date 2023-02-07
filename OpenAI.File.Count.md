@@ -13,5 +13,7 @@
 ## Remarks
 Returns the number of files that belong to the user's organization.
 
+The file list is fetched once and then cached to reduce the number of API requests. The cache is invalidated if you upload or delete a file, or if you pass the `True` as the `Refresh` parameter.
+
 ## See also
 * [File.Lookup](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Lookup)
