@@ -36,6 +36,7 @@ This example deletes a previously-created file.
 * [Delete](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Delete)
 * [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
 * [ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultType)
+* [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ToString)
 
 ## Properties
 * [Bytes As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Bytes)
