@@ -13,6 +13,7 @@ This class represents a fine-tuned version of one of the base AI models. Refer t
 * [Cancel](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune.Cancel)
 * [Delete](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune.Delete)
 * [ListEvents](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune.ListEvents)
+* [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.ToString)
 
 ## Properties
 * [Created As Date](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Created)
