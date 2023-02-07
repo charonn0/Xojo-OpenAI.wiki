@@ -8,9 +8,7 @@
 ## Remarks
 This class represents an AI model. Refer to the OpenAI documentation on the [`/v1/models`](https://beta.openai.com/docs/api-reference/models) endpoint for further details.
 
-## Shared Methods
-* [Count](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Count)
-* [Lookup](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Lookup)
+## Methods
 * [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.ToString)
 
 ## Properties
@@ -28,3 +26,8 @@ This class represents an AI model. Refer to the OpenAI documentation on the [`/v
 * [OwnedBy As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.OwnedBy)
 * [Parent As Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Parent)
 * [Root As Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Root)
+
+## Shared Methods
+* [Count](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Count)
+* [Lookup](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Lookup)
+
