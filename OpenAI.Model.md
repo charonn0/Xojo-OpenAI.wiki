@@ -29,6 +29,5 @@ This class represents an AI model. Refer to the OpenAI documentation on the [`/v
 
 ## Shared Methods
 * [Count](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Count)
-* [Create](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Create)
 * [Lookup](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Lookup)
 
