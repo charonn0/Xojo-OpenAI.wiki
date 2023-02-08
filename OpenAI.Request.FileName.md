@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-TBD.
+The file name of a [File](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File) upload.
