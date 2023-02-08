@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-If the request is an [Image](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image) edit request, this property refers to the original image.
+If the request is an [Image](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image) edit request, this property refers to the mask image.
