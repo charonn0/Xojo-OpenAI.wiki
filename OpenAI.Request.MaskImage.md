@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-TBD.
+If the request is an image edit request, this property refers to the mask image.
