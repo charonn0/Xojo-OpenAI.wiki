@@ -6,4 +6,7 @@
 ```
 
 ## Remarks
-TBD.
+Limits the number of tokens the AI will use in responding to your request.
+
+## See also
+* [What are tokens and how to count them](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them) in the OpenAI documentation.
