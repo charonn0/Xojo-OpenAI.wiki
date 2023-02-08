@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-TBD.
+If the request is a [File](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File) upload request, this is the "purpose" of the file.
