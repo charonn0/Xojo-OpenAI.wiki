@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-TBD.
+The ID of the fine-tune job.
