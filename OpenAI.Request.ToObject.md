@@ -9,4 +9,4 @@
 A `Variant` containing the request payload.
 
 ## Remarks
-Prepares to send the `Request` to OpenAI over HTTP.
+Internal use only. Prepares to send the `Request` to OpenAI over HTTP.
