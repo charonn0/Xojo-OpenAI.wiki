@@ -6,4 +6,6 @@
 ```
 
 ## Remarks
-TBD.
+The positive class in binary classification.
+
+This parameter is needed to generate precision, recall, and F1 metrics when doing binary classification.
