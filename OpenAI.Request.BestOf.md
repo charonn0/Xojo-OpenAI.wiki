@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-TBD.
+Generates `BestOf` completions server-side and returns the "best" (the one with the highest log probability per token). When used with `NumberOfResults`, `BestOf` controls the number of candidate completions and `NumberOfResults` specifies how many to return – `BestOf` must be greater than `NumberOfResults`.
