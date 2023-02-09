@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-The [AI model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model) to use for the request.
+The [AI model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model) or [FineTune](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune) to use for the request.
