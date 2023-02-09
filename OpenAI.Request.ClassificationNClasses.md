@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-TBD.
+The number of classes in a classification task. This parameter is required for multiclass classification.
