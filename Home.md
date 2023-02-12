@@ -23,8 +23,6 @@ _This screenshot depicts the Xojo-OpenAI demo window running on Windows 10_
 
 ## Synopsis
 
-### Caution: This project is still a work in progress and not everything works yet. 
-
 OpenAI API endpoints are exposed through several object classes:
 
 |Endpoint|Object Class|Comment|
