@@ -1,3 +1,6 @@
+# Examples
+See also the [OpenAI documentation examples page](https://platform.openai.com/examples).
+
 ## Correct text
 This example asks the AI to correct an English sentence.
 
