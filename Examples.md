@@ -1,6 +1,3 @@
-# Examples
-See also the [OpenAI documentation examples page](https://platform.openai.com/examples).
-
 ## Correct text
 This example asks the AI to correct an English sentence.
 
@@ -73,6 +70,8 @@ This example asks the AI to check a comment for offensive content.
 
 ## Sending a custom request
 This example creates a new [OpenAI.Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request) object and uses it to set the parameters of a custom request.
+
+See also the [OpenAI documentation examples page](https://platform.openai.com/examples).
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
