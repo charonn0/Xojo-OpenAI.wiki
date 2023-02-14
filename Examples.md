@@ -20,6 +20,19 @@ This example asks the AI to translate an English sentence into French.
   Dim translation As String = result.GetResult()
 ```
 
+## Answer questions based on supplied text
+This example asks the AI to answer questions using information provided in a natural language format (such as an encyclopedia article.)
+
+```realbasic
+  OpenAI.APIKey = "YOUR API KEY"
+  Dim request As New OpenAI.Request()
+  request.Model = OpenAI.Model.Lookup("text-davinci-003")
+  Dim baleeninfo As String ' the first paragraph of the wikipedia article on baleen whales
+  request.Prompt = "Based on the following text, what are baleen whales?" + EndOfLine.UNIX + EndOfLine.UNIX + baleeninfo
+  Dim reply As OpenAI.Response = OpenAI.Completion.Create(request)
+  Dim answer As String = reply.GetResult()
+```
+
 ## Explain source code
 This example asks the AI to explain a snippet of Python source code.
 
