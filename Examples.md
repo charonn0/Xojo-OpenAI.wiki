@@ -33,17 +33,6 @@ This example asks the AI to answer questions using information provided in a nat
   Dim answer As String = reply.GetResult()
 ```
 
-## Explain source code
-This example asks the AI to explain a snippet of Python source code.
-
-```realbasic
-  OpenAI.APIKey = "YOUR API KEY"
-  Dim instruction As String = """""""" + EndOfLine.UNIX + "Here's what the above class is doing:" + EndOfLine.UNIX + "1." + EndOfLine.UNIX + EndOfLine.UNIX
-  Dim prompt As String = "print('Hello, world!')" + EndOfLine.UNIX + EndOfLine.UNIX
-  Dim result As OpenAI.Response = OpenAI.Completion.Create(prompt + instruction, 1, OpenAI.Model.Lookup("code-davinci-002"))
-  Dim explanation As String = result.GetResult()
-```
-
 ## Generate picture
 This example asks the AI to generate a picture from a natural language prompt.
 
