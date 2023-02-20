@@ -2,7 +2,7 @@
 
 ## Method signature
 ```realbasic
- Shared Function IsValid(Request As OpenAI.Request) As Boolean
+ Shared Function IsValid(Request As OpenAI.Request) As OpenAI.ValidationError
 ```
 
 ## Parameters
@@ -11,4 +11,4 @@
 |Request|OpenAI.Request|The request to validate.|
 
 ## Return value
-Returns `True` if the `Request` appears to be valid for this endpoint.
+Returns a member of the [ValidationError](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ValidationError) enum indicating whether and how the `Request` appears to be invalid for this endpoint.
