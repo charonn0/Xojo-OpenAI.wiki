@@ -15,7 +15,7 @@ Most properties are not valid for all endpoints. Refer to the [OpenAI documentat
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
   Dim request As New OpenAI.Request
-  request.Model = OpenAI.Model.Lookup("text-davinci-003")
+  request.Model = "text-davinci-003"
   request.MaxTokens = 60
   request.Prompt = "What is the airspeed velocity of an unladen European swallow?"
   Dim result As OpenAI.Response = OpenAI.Completion.Create(request)

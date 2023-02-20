@@ -26,7 +26,7 @@ This example asks the AI to answer questions using information provided in a nat
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
   Dim request As New OpenAI.Request()
-  request.Model = OpenAI.Model.Lookup("text-davinci-003")
+  request.Model = "text-davinci-003"
   Dim baleeninfo As String ' the first paragraph of the wikipedia article on baleen whales
   request.Prompt = "Based on the following text, what are baleen whales?" + EndOfLine.UNIX + EndOfLine.UNIX + baleeninfo
   Dim reply As OpenAI.Response = OpenAI.Completion.Create(request)
@@ -79,7 +79,7 @@ See also the [OpenAI documentation examples page](https://platform.openai.com/ex
   OpenAI.APIKey = "YOUR API KEY"
   Dim request As New OpenAI.Request
   request.Prompt = "What is the airspeed velocity of an unladen European swallow?"
-  request.Model = OpenAI.Model.Lookup("text-davinci-003")
+  request.Model = "text-davinci-003"
   request.Temperature = 0.9
   request.NumberOfResults = 5
   request.BestOf = 10
