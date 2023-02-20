@@ -24,10 +24,12 @@ Contains all methods, properties, classes, etc. relating to OpenAI.
 
 ## Enumerations
 * [ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ResultType)
+* [ValidationError](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ValidationError)
 
 ## Properties
 
 * [APIKey As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.APIKey)
+* [OrganizationID As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.OrganizationID)
 
 ## Constants
 * `Private Const OPENAI_URL = "https://api.openai.com"`: The base URL of the OpenAI API
