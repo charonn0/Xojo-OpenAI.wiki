@@ -29,8 +29,8 @@ This example asks the AI to answer questions using information provided in a nat
   request.Model = "text-davinci-003"
   Dim baleeninfo As String ' the first paragraph of the wikipedia article on baleen whales
   request.Prompt = "Based on the following text, what are baleen whales?" + EndOfLine.UNIX + EndOfLine.UNIX + baleeninfo
-  Dim reply As OpenAI.Response = OpenAI.Completion.Create(request)
-  Dim answer As String = reply.GetResult()
+  Dim result As OpenAI.Response = OpenAI.Completion.Create(request)
+  Dim answer As String = result.GetResult()
 ```
 
 ## Generate picture
