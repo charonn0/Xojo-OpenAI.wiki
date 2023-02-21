@@ -9,4 +9,4 @@ Gets and sets whether completion requests will be validated before sending them 
 
 ## See also
 * [Completion.IsValid](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion.IsValid) method
-* [Response.Prevalidate](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion.IsValid) property
+* [Response.Prevalidate](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Prevalidate) property
