@@ -22,3 +22,6 @@ This class represents an API content moderation response. Refer to the OpenAI do
 ## Shared methods
 * [Create](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Moderation.Create)
 * [IsValid](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Moderation.IsValid)
+
+## Shared properties
+* [Prevalidate As Boolean](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Moderation.Prevalidate)
