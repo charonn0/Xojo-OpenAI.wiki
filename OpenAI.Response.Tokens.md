@@ -1,0 +1,15 @@
+# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[Response](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response).Tokens
+
+## Method signature
+```realbasic
+ Function Tokens(ResultIndex As Integer = 0) As OpenAI.TokenEngine
+```
+
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|ResultIndex|Integer|Optional. The index of the result to retrieve if there are more than one. If the index is invalid then an `OutOfBoundsException` will be raised.|
+
+## Return value
+A reference to a TokenEngine for the result at `ResultIndex`
+
