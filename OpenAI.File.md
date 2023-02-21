@@ -34,17 +34,23 @@ This example deletes a previously-created file.
 ```
 ## Methods
 * [Delete](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Delete)
+* [FinishReason](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.FinishReason)
 * [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
-* [ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultType)
+* [GetResultAttribute](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResultAttribute)
+* [Tokens](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Tokens)
 * [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ToString)
 
 ## Properties
 * [Bytes As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Bytes)
 * [Created As Date](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Created)
-* [ID As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.ID)
+* [ID As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ID)
 * [Name As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Name)
+* [PromptTokenCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.PromptTokenCount)
 * [Purpose As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Purpose)
+* [ReplyTokenCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ReplyTokenCount)
 * [ResultCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultCount)
+* [ResultType As OpenAI.ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultType)
+* [TokenCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.TokenCount)
 * [Type As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Type)
 
 ## Shared methods
@@ -52,3 +58,6 @@ This example deletes a previously-created file.
 * [Create](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Create)
 * [IsValid](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.IsValid)
 * [Lookup](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Lookup)
+
+## Shared properties
+* [Prevalidate As Boolean](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Prevalidate)
