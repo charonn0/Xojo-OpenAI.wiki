@@ -9,4 +9,4 @@ Gets and sets whether file operations will be validated before sending them to t
 
 ## See also
 * [File.IsValid](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.IsValid) method
-* [Response.Prevalidate](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion.IsValid) property
+* [Response.Prevalidate](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Prevalidate) property
