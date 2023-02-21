@@ -11,15 +11,20 @@ This class represents an API image response. Refer to the OpenAI documentation o
 
 ## Methods
 * [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
-* [ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultType)
+* [GetResultAttribute](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResultAttribute)
 * [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ToString)
 
 ## Properties
 * [Created As Date](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Created)
+* [ID As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ID)
 * [ResultCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultCount)
+* [ResultType As OpenAI.ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultType)
 
 ## Shared methods
 * [CreateVariation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.CreateVariation)
 * [Edit](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.Edit)
 * [Generate](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.Generate)
 * [IsValid](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.IsValid)
+
+## Shared properties
+* [Prevalidate As Boolean](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.Prevalidate)
