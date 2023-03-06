@@ -17,7 +17,7 @@
 
 |Name|Type|Comment|
 |----|----|-------|
-|AudioFile|FolderItem|The media file to trascribe.|
+|AudioFile|FolderItem|The media file to transcribe.|
 |Language|String|Optional. The language of the `AudioFile`.|
 |Prompt|String|Optional. A prompt to hint the AI about how to interpret the `AudioFile`.|
 |FileMIMEType|String|Optional. Specifies the MIMEtype of the `AudioFile`.|
