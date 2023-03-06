@@ -20,6 +20,16 @@ This example asks the AI to translate an English sentence into French.
   Dim translation As String = result.GetResult()
 ```
 
+## Translate audio
+This example uploads an MP3 file of a speech for the AI to translate into English text:
+
+```realbasic
+  OpenAI.APIKey = "YOUR KEY HERE"
+  Dim file As FolderItem = SpecialFolder.Desktop.Child("speech.mp3")
+  Dim reply As OpenAI.Response = OpenAI.AudioTranscription.Create(file)
+  Dim transcript As String = reply.GetResult()
+```
+
 ## Answer questions based on supplied text
 This example asks the AI to answer questions using information provided in a natural language format (such as an encyclopedia article.)
 
@@ -68,6 +78,32 @@ This example asks the AI to check a comment for offensive content.
     Dim scores As JSONItem = response.Value("category_scores")
     ' etc
   End If
+```
+
+## Chatting with an AI assistant
+This example chats with an AI assistant.
+
+```realbasic
+  OpenAI.APIKey = "YOUR KEY HERE"
+  Dim reply As OpenAI.ChatCompletion = OpenAI.ChatCompletion.Create("user", "Hello, I've come here looking for an argument.")
+  Dim chatresult As String = reply.GetResult() ' assistant: No you haven't!
+  
+  reply = reply.GenerateNext("user", "Yes I have!")
+  chatresult = reply.GetResult() ' assistant: Sorry, is this the 5 minute argument, or the whole half hour?
+  
+  reply = reply.GenerateNext("user", "What?")
+  chatresult = reply.GetResult() ' assistant: Are you here for the whole half hour?
+  
+  'etc.
+```
+
+## Generate subtitles for a video
+This example uploads an MP4 video file of a speech and asks the AI to generate a SRT (subtitles) file for it.
+
+```realbasic
+  OpenAI.APIKey = "YOUR KEY HERE"
+  Dim file As FolderItem = SpecialFolder.Desktop.Child("speech.mp4")
+  Dim subtitles As String = OpenAI.AudioTranscription.CreateRaw(file, "srt")
 ```
 
 ## Sending a custom request
