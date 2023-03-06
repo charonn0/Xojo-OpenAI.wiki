@@ -24,8 +24,8 @@ This class represents an API chat completion response. Refer to the OpenAI docum
 * [ResultType As OpenAI.ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultType)
 
 ## Shared methods
-* [Create](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.Create)
-* [IsValid](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.IsValid)
+* [Create](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion.Create)
+* [IsValid](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion.IsValid)
 
 ## Shared properties
-* [Prevalidate As Boolean](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.Prevalidate)
+* [Prevalidate As Boolean](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion.Prevalidate)
