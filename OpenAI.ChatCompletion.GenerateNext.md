@@ -10,6 +10,7 @@ Function GenerateNext(Role As String, Content As String, Model As OpenAI.Model =
 |----|----|-------|
 |Role|String|One of "user", "assistant", or "system", identifying the speaker of the message.|
 |Content|String|The message that the speaker is sending to the chat.|
+|Model|[Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model)|Optional. An AI model to use for the request. If not specified then `gpt-3.5-turbo` is used.|
 
 ## Return value
 A new instance of `ChatCompletion` containing the AI's reply to the message.
