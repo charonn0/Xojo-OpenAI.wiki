@@ -1,0 +1,36 @@
+# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).ChatCompletion
+
+## Class Declaration
+```realbasic
+ Protected Class ChatCompletionData
+```
+
+## Remarks
+This class represents sequence of zero or more chat messages, which provide the context for the AI in [ChatCompletion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion) requests.
+
+Messages may be attributed one of three entities: `"user"`, `"assistant"`, and `"system"`. A chat conversation is typically, but not necessarily, initiated with the `"system"` user providing guidance to the AI `"assistant"` as to how to respond to the `"user"`.
+
+```realbasic
+ Dim chatlog As New OpenAI.ChatCompletionData
+ chatlog.AddMessage("system", "You are a helpful assistant.")
+ Dim reply As OpenAI.ChatCompletion = OpenAI.ChatCompletion.Create(chatlog, "user", "Who won the world series in 2020?")
+```
+
+## Methods
+* [AddMessage](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.AddMessage)
+* [Constructor](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.Constructor)
+* [GetMessage](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.GetMessage)
+* [InsertMessage](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.InsertMessage)
+* [Operator_Convert](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.Operator_Convert)
+* [RemoveMessage](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.RemoveMessage)
+* [Save](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.Save)
+* [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.ToString)
+
+## Properties
+* [MessageCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.MessageCount)
+
+## Shared methods
+* [Load](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.Load)
+
+## See also
+* [ChatCompletion.ChatLog](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion.ChatLog)
