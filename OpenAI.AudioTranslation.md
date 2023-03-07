@@ -16,7 +16,7 @@ This example uploads a file for translation:
  OpenAI.APIKey = "YOUR KEY HERE"
  Dim file As FolderItem = SpecialFolder.Desktop.Child("speech.mp3")
  Dim reply As OpenAI.Response = OpenAI.AudioTranslation.Create(file)
- Dim transcript As String = reply.GetResult()
+ Dim translation As String = reply.GetResult()
 ```
 
 This example requests the output in raw SRT (subtitles file) format.
@@ -24,7 +24,7 @@ This example requests the output in raw SRT (subtitles file) format.
 ```realbasic
  OpenAI.APIKey = "YOUR KEY HERE"
  Dim file As FolderItem = SpecialFolder.Desktop.Child("speech.mp3")
- Dim transcript As String = OpenAI.AudioTranslation.CreateRaw(file, "srt")
+ Dim translation As String = OpenAI.AudioTranslation.CreateRaw(file, "srt")
 ```
 
 ## Methods
