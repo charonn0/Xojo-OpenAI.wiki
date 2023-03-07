@@ -1,4 +1,4 @@
-# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[Response](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response).Token
+# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[TokenEngine](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.TokenEngine).Token
 
 ## Method signature
 ```realbasic
