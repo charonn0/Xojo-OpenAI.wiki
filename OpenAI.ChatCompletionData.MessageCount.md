@@ -1,6 +1,6 @@
 # [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[ChatCompletionData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData).MessageCount
 
-## Method signature
+## Property declaration
 ```realbasic
 Dim MessageCount As Integer ' read-only
 ```
