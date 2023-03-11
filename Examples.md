@@ -26,8 +26,8 @@ This example uploads an MP3 file of a speech for the AI to translate into Englis
 ```realbasic
   OpenAI.APIKey = "YOUR KEY HERE"
   Dim file As FolderItem = SpecialFolder.Desktop.Child("speech.mp3")
-  Dim reply As OpenAI.Response = OpenAI.AudioTranscription.Create(file)
-  Dim transcript As String = reply.GetResult()
+  Dim reply As OpenAI.Response = OpenAI.AudioTranslation.Create(file)
+  Dim translation As String = reply.GetResult()
 ```
 
 ## Answer questions based on supplied text
