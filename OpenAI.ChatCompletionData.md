@@ -1,4 +1,4 @@
-# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).ChatCompletion
+# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).ChatCompletionData
 
 ## Class Declaration
 ```realbasic
