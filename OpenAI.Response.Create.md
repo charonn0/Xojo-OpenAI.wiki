@@ -23,4 +23,4 @@
 |RequestMethod|String|Optional. The HTTP request method to use. Defaults to `POST`.|
 
 ## Return value
-Returns a new instance of `OpenAI.Response` containing the response to the query.
+Returns a new instance of `OpenAI.Response` containing the response(s) to the request.
