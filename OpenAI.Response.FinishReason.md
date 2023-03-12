@@ -16,4 +16,4 @@ A `String` containing the stop reason.
 ## Remarks
 Returns the reason for finishing the result at `Index`, as a String. Not all endpoints supply this information.
 
-Typical finish reasons include `"length"` meaning the token limit was reached, and `"stop"` meaning the AI stopped at a natural stopping point.
+Typical finish reasons include `"length"` meaning the token limit was reached, and `"stop"` meaning the AI reached a natural stopping point.
