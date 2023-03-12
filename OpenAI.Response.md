@@ -6,7 +6,24 @@
 ```
 
 ## Remarks
-This class represents an API response.
+This class represents a generic API response. It is the common ancestor to all other response classes, but can be directly for "raw" access to the OpenAI API.
+
+### Example
+This example sends a request to the [`/v1/completions`](https://beta.openai.com/docs/api-reference/completions) endpoint, and collects the raw JSON output.
+
+```realbasic
+  Dim request As New OpenAI.Request
+  request.Prompt = "What is the airspeed velocity of an unladen European swallow?"
+  request.Model = "text-davinci-003"
+  request.NumberOfResults = 5
+  request.BestOf = 10
+  
+  Dim result As OpenAI.Response = OpenAI.Response.Create("/v1/completions", request)
+  Dim choices() As JSONItem
+  For i As Integer = 0 To result.ResultCount - 1
+    choices.Append(result.GetResult(i))
+  Next
+```
 
 ## Methods
 * [FinishReason](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.FinishReason)
