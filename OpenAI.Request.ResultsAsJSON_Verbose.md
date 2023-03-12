@@ -1,8 +1,8 @@
-# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request).ResultsAsJSON
+# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request).ResultsAsJSON_Verbose
 
 ## Property declaration
 ```realbasic
- Dim ResultsAsJSON As Boolean
+ Dim ResultsAsJSON_Verbose As Boolean
 ```
 
 ## Remarks
