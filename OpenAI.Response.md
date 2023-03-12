@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class represents a generic API response. It is the common ancestor to all other response classes, but can be directly for "raw" access to the OpenAI API.
+This class represents a generic API response. It is the common ancestor to all other response classes, but can be used directly for "raw" access to the OpenAI API.
 
 ### Example
 This example sends a request to the [`/v1/completions`](https://beta.openai.com/docs/api-reference/completions) endpoint, and collects the raw JSON output.
