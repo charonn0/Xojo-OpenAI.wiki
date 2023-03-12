@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-For AudioTranscription and AudioTranslation requests, setting this property to `True` will request the image result to be embedded in a standard JSON result.
+For AudioTranscription and AudioTranslation requests, setting this property to `True` will request the result to be embedded in a standard JSON result.
 
 ## See also
 * [Request.ResponseFormat](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.ResponseFormat)
