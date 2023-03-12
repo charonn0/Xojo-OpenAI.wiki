@@ -14,4 +14,4 @@
 A `Variant` containing the result. This may be a `String`, a `Picture`, a `JSONItem`, or another kind of data depending on the request. Refer to [Response.ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultType) to determine the type of the result.
 
 ## Remarks
-Use this method to retrieve the response(s) to the query. The first (and often only) response is at index zero. The last response is at [Response.ResultCount](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultCount)-1.
+Use this method to retrieve the response(s) to the request. The first (and often only) response is at index zero. The last response is at [Response.ResultCount](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultCount)-1.
