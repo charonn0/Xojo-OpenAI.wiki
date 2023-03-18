@@ -12,6 +12,8 @@
     * [Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model)
       * [FineTune](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune)
     * [OpenAIException](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.OpenAIException)
+    * [ChatCompletionData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData)
+    * [FineTuneData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneData)
 ***
 
 * [Examples](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples)
