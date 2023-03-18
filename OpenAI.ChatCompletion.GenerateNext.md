@@ -16,7 +16,7 @@ Function GenerateNext(Role As String, Content As String, Model As OpenAI.Model =
 A new instance of `ChatCompletion` containing the AI's reply to the message.
 
 ## Remarks
-Pass the `Role` and Content of the next chat message to receive a new instance of `ChatCompletion` containing the generated reply to that message.
+Pass the `Role` and `Content` of the next chat message to receive a new instance of `ChatCompletion` containing the generated reply to that message.
 
 ## Example
 This example demonstrates how to use this method to carry on a chat conversation:
