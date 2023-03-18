@@ -16,7 +16,7 @@ Function GenerateNext(Role As String, Content As String, Model As OpenAI.Model =
 A new instance of `ChatCompletion` containing the AI's reply to the message.
 
 ## Remarks
-Pass the `Role` and `Content` of the next chat message to receive a new instance of `ChatCompletion` containing the generated reply to that message.
+Pass the `Role` and `Content` of the user's chat message to generate the AI assistant's reply to that message. The AI is provided with [a complete transcript](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion.ChatLog) of the chat so far to give it the necessary context.
 
 ## Example
 This example demonstrates how to use this method to carry on a chat conversation:
