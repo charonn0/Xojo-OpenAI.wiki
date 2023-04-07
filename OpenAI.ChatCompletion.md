@@ -29,3 +29,6 @@ This class represents an API chat completion response. Refer to the OpenAI docum
 
 ## Shared properties
 * [Prevalidate As Boolean](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion.Prevalidate)
+
+## See also
+* [Chat example](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#chatting-with-an-ai-assistant)
