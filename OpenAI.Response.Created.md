@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-This property contains the data/time when this response was generated.
+This property contains the date and time when this response was generated.
