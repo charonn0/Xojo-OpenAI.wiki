@@ -9,6 +9,17 @@
 ## Remarks
 This class represents an API content moderation response. Refer to the OpenAI documentation on the [`/v1/moderations`](https://beta.openai.com/docs/api-reference/moderations) endpoint for further details.
 
+```realbasic
+ OpenAI.APIKey = "YOUR API KEY"
+ Dim result As OpenAI.Response = OpenAI.Moderation.Create("I will kill that bitch")
+ Dim response As JSONItem = result.GetResult()
+ If response.Value("flagged") = True Then
+   Dim categories As JSONItem = response.Value("categories")
+   Dim scores As JSONItem = response.Value("category_scores")
+   ' etc
+ End If
+```
+
 ## Methods
 * [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
 * [GetResultAttribute](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResultAttribute)
