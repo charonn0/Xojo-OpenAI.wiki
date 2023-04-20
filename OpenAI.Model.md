@@ -8,6 +8,26 @@
 ## Remarks
 This class represents an AI model. Refer to the OpenAI documentation on the [`/v1/models`](https://beta.openai.com/docs/api-reference/models) endpoint for further details.
 
+Use the `Count()` and `Lookup()` shared methods to list and select from the available AI models, or use the `Operator_Convert()` method to create an instance of `Model` from the model name as a string. `Operator_Convert()` will raise an exception if the model name is invalid.
+
+### Example
+Listing and selecting from available models:
+```realbasic
+ ' using Count() and Lookup() to find the model you want
+ Dim m As OpenAI.Model
+ For i As Integer = 0 To OpenAI.Model.Count - 1
+   If OpenAI.Model.Lookup(i).ID = "text-davinci-003" Then
+     m = OpenAI.Model.Lookup(i)
+     Exit For
+   End If
+ Next
+```
+Or, calling `Operator_Convert()` with the name of the model:
+```realbasic
+ ' converting from the name
+ Dim m As OpenAI.Model = "text-davinci-003"
+```
+
 ## Methods
 * [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.ToString)
 
