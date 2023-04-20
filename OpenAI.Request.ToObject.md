@@ -9,4 +9,4 @@
 A `Variant` containing the request payload.
 
 ## Remarks
-Internal use only. Serializes the request in preparation for transmission.
+_**Internal use only**_. Serializes the request in preparation for transmission.
