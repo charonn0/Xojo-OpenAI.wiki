@@ -32,3 +32,9 @@ This class represents an API text completion or edit response. Refer to the Open
 
 ## Shared properties
 * [Prevalidate As Boolean](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion.Prevalidate)
+
+## See also
+* Examples:
+    * [Correct natural language](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#correct-text)
+    * [Translate natural language](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#translate-text)
+    * [Answers from supplied text](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#answer-questions-based-on-supplied-text)
