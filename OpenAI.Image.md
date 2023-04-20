@@ -28,3 +28,8 @@ This class represents an API image response. Refer to the OpenAI documentation o
 
 ## Shared properties
 * [Prevalidate As Boolean](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.Prevalidate)
+
+## See also
+* Examples
+  * [Generate picture](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#generate-picture)
+  * [Edit picture](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#edit-a-picture)
