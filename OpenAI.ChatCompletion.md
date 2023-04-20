@@ -36,7 +36,23 @@ You can provide further guidance to the AI assistant by inserting a few example 
  ' etc
 ```
 
-Refer to the [chat example](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#chatting-with-an-ai-assistant) for a more complete demonstration.
+Once you have created the initial response, you can continue the conversation in context by calling the `GenerateNext()` method. 
+
+```realbasic
+ Dim chatlog As New OpenAI.ChatCompletionData
+ chatlog.AddMessage("system", "You are re-enacting a famous Monty Python sketch with the user.")
+
+ Dim reply As OpenAI.ChatCompletion = OpenAI.ChatCompletion.Create(chatlog, "user", "Hello, I've come here looking for an argument.")
+ Dim chatresult As String = reply.GetResult() ' assistant: No you haven't!
+  
+ reply = reply.GenerateNext("user", "Yes I have!")
+ chatresult = reply.GetResult() ' assistant: Sorry, is this the 5 minute argument, or the whole half hour?
+  
+ reply = reply.GenerateNext("user", "What?")
+ chatresult = reply.GetResult() ' assistant: Are you here for the whole half hour?
+  
+ 'etc.
+```
 
 ## Methods
 * [GenerateNext](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion.GenerateNext)
