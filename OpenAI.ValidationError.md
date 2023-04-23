@@ -2,7 +2,7 @@
 
 ## Enumeration
 ```realbasic
- Enum ValidationError
+ Protected Enum ValidationError
   BatchSize
    BestOf
    ClassificationBetas
@@ -11,16 +11,19 @@
    ComputeClassificationMetrics
    Echo
    File
+   FileMIMEType
    FileName
    FineTuneID
    FrequencyPenalty
    Input
    Instruction
+   Language
    LearningRateMultiplier
    LogItBias
    LogProbabilities
    MaskImage
    MaxTokens
+   Messages
    Model
    NumberOfEpochs
    NumberOfResults
@@ -28,7 +31,7 @@
    Prompt
    PromptLossWeight
    Purpose
-   ResultsAsURL
+   ResultsAsType
    Size
    SourceImage
    Stop
@@ -37,7 +40,8 @@
    Top_P
    TrainingFile
    ValidationFile
-  None
+   None
+  ResultsAsURL=ValidationError.ResultsAsType
 ```
 
 ## Remarks
