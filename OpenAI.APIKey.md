@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Set this property to contain your OpenAI API key before attempting to make any requests.
+You **MUST** set this property to contain your OpenAI API key before attempting to make any requests.
