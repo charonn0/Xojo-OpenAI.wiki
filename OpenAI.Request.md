@@ -25,8 +25,8 @@ Most properties are not valid for all endpoints. Refer to the [OpenAI documentat
 ## Methods
 * [Constructor](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.Constructor)
 * [IsSet](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.IsSet)
+* [Operator_Convert](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.Operator_Convert)
 * [Set](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.Set)
-* [ToObject](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.ToObject)
 * [UnSet](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.UnSet)
 
 ## Properties
