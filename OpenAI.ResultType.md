@@ -2,12 +2,12 @@
 
 ## Enumeration
 ```realbasic
- Enum ResultType
+ Protected Enum ResultType
   String
   Picture
   PictureURL
   FileObject
- JSONObject
+  JSONObject
 ```
 
 ## Remarks
