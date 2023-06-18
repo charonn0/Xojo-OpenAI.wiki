@@ -12,3 +12,8 @@
 
 ## Remarks
 Deletes the specified request parameter. The `KeyName` must exactly match the name used by the API.
+
+## See also
+* [Request.Set](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.Set)
+* [Request.IsSet](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.IsSet)
+
