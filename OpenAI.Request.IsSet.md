@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|KeyName|String|The name of the JSON key to add to the request.|
+|KeyName|String|The name of the JSON key to look for.|
 
 ## Return value
 Returns `True` if the `KeyName` has been set.
