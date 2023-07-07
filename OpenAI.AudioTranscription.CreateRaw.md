@@ -18,8 +18,8 @@
 |Name|Type|Comment|
 |----|----|-------|
 |AudioFile|FolderItem|The media file to transcribe.|
-|ResponseFormat|String|The output format of the transcript.|
-|Language|String|Optional. The language of the `AudioFile`.|
+|ResponseFormat|String|The output format of the transcript. One of: `"json"`, `"text"`, `"srt"`, `"verbose_json"`, or `"vtt"`.|
+|Language|String|Optional. The language of the `AudioFile`. Ideally, but not necessarily, its ISO 639-1 language code.|
 |Prompt|String|Optional. A hint the AI about how to interpret the `AudioFile`.|
 |FileMIMEType|String|Optional. Specifies the MIMEtype of the `AudioFile`.|
 
