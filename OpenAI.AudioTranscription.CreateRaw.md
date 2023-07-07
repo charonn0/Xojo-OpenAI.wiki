@@ -20,7 +20,7 @@
 |AudioFile|FolderItem|The media file to transcribe.|
 |ResponseFormat|String|The output format of the transcript.|
 |Language|String|Optional. The language of the `AudioFile`.|
-|Prompt|String|Optional. A prompt to hint the AI about how to interpret the `AudioFile`.|
+|Prompt|String|Optional. A hint the AI about how to interpret the `AudioFile`.|
 |FileMIMEType|String|Optional. Specifies the MIMEtype of the `AudioFile`.|
 
 ## Return value
