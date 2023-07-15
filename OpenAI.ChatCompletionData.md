@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class represents sequence of zero or more chat messages, which provide the context for the AI in [ChatCompletion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion) requests.
+This class represents a sequence of zero or more chat messages, which provide the context for the AI in [ChatCompletion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion) requests.
 
 Messages may be attributed to one of three entities: `"user"`, `"assistant"`, or `"system"`. A chat conversation is typically, but not necessarily, initiated with the `"system"` providing guidance to the AI `"assistant"` as to how to respond to the `"user"`.
 
