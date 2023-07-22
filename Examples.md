@@ -1,5 +1,5 @@
 ## Correct text
-This example asks the AI to correct an English sentence.
+This example uses the [OpenAI.Completion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion) class to correct an English sentence.
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
@@ -10,7 +10,7 @@ This example asks the AI to correct an English sentence.
 ```
 
 ## Translate text
-This example asks the AI to translate an English sentence into French.
+This example uses the [OpenAI.Completion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion) class to translate an English sentence into French.
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
@@ -21,7 +21,7 @@ This example asks the AI to translate an English sentence into French.
 ```
 
 ## Translate audio
-This example uploads an MP3 file of a speech for the AI to translate into English text:
+This example uses the [OpenAI.AudioTranslation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.AudioTranslation) class to upload an MP3 file for transcription into English text:
 
 ```realbasic
   OpenAI.APIKey = "YOUR KEY HERE"
@@ -31,7 +31,7 @@ This example uploads an MP3 file of a speech for the AI to translate into Englis
 ```
 
 ## Answer questions based on supplied text
-This example asks the AI to answer questions using information provided in a natural language format (such as an encyclopedia article.)
+This example uses the [OpenAI.Completion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion) class to answer questions based on information provided in a natural language format (such as an encyclopedia article.)
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
@@ -44,7 +44,7 @@ This example asks the AI to answer questions using information provided in a nat
 ```
 
 ## Generate picture
-This example asks the AI to generate a picture from a natural language prompt.
+This example uses the [OpenAI.Image](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image) class to generate a picture from a natural language prompt.
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
@@ -53,7 +53,7 @@ This example asks the AI to generate a picture from a natural language prompt.
 ```
 
 ## Edit a picture
-This example asks the AI to edit a picture from a natural language prompt and a mask picture. The mask is a picture of the same dimensions as the original whose fully transparent areas (i.e. where alpha is zero) indicates where the original should be edited. If the original is already transparent in the target areas then the mask can be omitted.
+This example uses the [OpenAI.Image](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image) class to edit a picture from a natural language prompt and a mask picture. The mask is a picture of the same dimensions as the original whose fully transparent areas (i.e. where alpha is zero) indicates where the original should be edited. If the original is already transparent in the target areas then the mask can be omitted.
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
@@ -67,7 +67,7 @@ This example asks the AI to edit a picture from a natural language prompt and a 
 ```
 
 ## Check text for offensive content
-This example asks the AI to check a comment for offensive content.
+This example uses the [OpenAI.Moderation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Moderation) class to check a comment for offensive content.
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
@@ -81,7 +81,7 @@ This example asks the AI to check a comment for offensive content.
 ```
 
 ## Chatting with an AI assistant
-This example chats with an AI assistant.
+This example uses the [OpenAI.ChatCompletion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion) class to chat with an AI assistant.
 
 ```realbasic
   OpenAI.APIKey = "YOUR KEY HERE"
@@ -98,7 +98,7 @@ This example chats with an AI assistant.
 ```
 
 ## Generate subtitles for a video
-This example uploads an MP4 video file of a speech and asks the AI to generate a SRT (subtitles) file for it.
+This example uses the [OpenAI.AudioTranscription](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.AudioTranscription) class to upload an MP$ file for transcription into SRT (subtitles) format.
 
 ```realbasic
   OpenAI.APIKey = "YOUR KEY HERE"
@@ -107,7 +107,7 @@ This example uploads an MP4 video file of a speech and asks the AI to generate a
 ```
 
 ## Sending a custom request
-This example creates a new [OpenAI.Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request) object and uses it to set the parameters of a custom request.
+This example uses the [OpenAI.Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request) class to set the parameters of a custom request. 
 
 See also the [OpenAI documentation examples page](https://platform.openai.com/examples).
 
