@@ -6,9 +6,9 @@
 ```
 
 ## Remarks
-This class represents an API Request. Set the appropriate properties of this class to build your `Request`, then pass it to the factory method that corresponds to the API endpoint you want to make the request of.
+This class represents an API request. Set the appropriate properties of this class to build your request, then pass it to the factory method that corresponds to the API endpoint you want to make the request of.
 
-Most properties are not valid for all endpoints. Refer to the [OpenAI documentation](https://platform.openai.com/docs/api-reference/introduction) for the endpoint you're interacting with to determine which properties are mandatory, which are optional, and which are invalid. If a `Request` has invalid properties set then an exception will be raised when it gets rejected by the endpoint.
+Most properties are not valid for all endpoints. Refer to the [OpenAI documentation](https://platform.openai.com/docs/api-reference/introduction) for the endpoint you're interacting with to determine which properties are mandatory, which are optional, and which are invalid. If a `Request` has invalid properties set then an [exception](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.OpenAIException) will be raised when it gets rejected by the endpoint.
 
 ## Example
 
