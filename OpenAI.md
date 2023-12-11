@@ -17,6 +17,7 @@ Contains all methods, properties, classes, etc. relating to OpenAI.
   * [FineTune](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune)
 * [OpenAIException](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.OpenAIException)
 * [Response](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response)
+  * [AudioGeneration](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Audiogeneration)
   * [AudioTranscription](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.AudioTranscription)
     * [AudioTranslation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.AudioTranslation)
   * [ChatCompletion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion)
