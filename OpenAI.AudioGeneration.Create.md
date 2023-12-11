@@ -13,7 +13,7 @@
 |----|----|-------|
 |Request|[Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request)|An OpenAI request object.|
 
-#### `Create(FolderItem, String, String, String)`
+#### `Create(FolderItem, OpenAI.Model, String, Single, String)`
 
 |Name|Type|Comment|
 |----|----|-------|
@@ -22,6 +22,7 @@
 |Voice|String|The AI voice to use.|
 |Speed|Single|Optional. If specified, how fast the AI should speak. Valid values are between `0.25` and `4.0`.|
 |ResponseFormat|String|Optional. If specified, the audio file format to return. Valid values are "mp3", "opus", "aac", and "flac".|
+
 
 ## Return value
 Returns a new instance of `OpenAI.AudioGeneration` containing the response to the request.
