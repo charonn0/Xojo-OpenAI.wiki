@@ -77,16 +77,15 @@ If both `USE_RBLIBCURL` and `USE_MBS` are `True` then `USE_RBLIBCURL` takes prec
 If you are using neither RB-libcURL nor MBS then set both `USE_RBLIBCURL` and `USE_MBS` to `False` to avoid compiler errors.
 
 ## [Examples](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples)
-* Text
-  * [Correct natural language](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#correct-text)
-  * [Translate natural language](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#translate-text)
-  * [Answers from supplied text](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#answer-questions-based-on-supplied-text)
-  * [Detect offensive content](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#check-text-for-offensive-content)
-  * [Chat with an AI assistant](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#chatting-with-an-ai-assistant)
-* Images
-  * [Generate picture](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#generate-picture)
-  * [Edit picture](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#edit-a-picture)
-* Audio
-  * [Translate audio](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#translate-audio)
-  * [Generate subtitles](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#generate-subtitles-for-a-video)
-* [Sending custom requests](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#sending-a-custom-request)
+  * Text
+    * [Chat with an AI assistant](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#chatting-with-an-ai-assistant)
+    * [Translate text](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#translate-text)
+    * [Detect offensive content](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#check-text-for-offensive-content)
+  * Images
+    * [Generate picture](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#generate-picture)
+    * [Edit picture](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#edit-a-picture)
+  * Audio
+    * [Translate audio](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#translate-audio)
+    * [Generate subtitles](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#generate-subtitles-for-a-video)
+    * [Speech synthesis](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#speech-synthesis)
+  * [Sending custom requests](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples#sending-a-custom-request)
