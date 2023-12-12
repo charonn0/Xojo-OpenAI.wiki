@@ -36,13 +36,13 @@ This example uses the [OpenAI.AudioTranscription](https://github.com/charonn0/Xo
 ```
 
 ## Translate text
-This example uses the [OpenAI.Completion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion) class to translate an English sentence into French.
+This example uses the [OpenAI.ChatCompletion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion) class to translate an English sentence into French.
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
   Dim instruction As String = "Translate this into French: " + EndOfLine.UNIX + EndOfLine.UNIX
   Dim prompt As String = "Hello, I would like to purchase some matches"
-  Dim result As OpenAI.Response = OpenAI.Completion.Create(instruction + prompt)
+  Dim result As OpenAI.Response = OpenAI.ChatCompletion.Create("user", instruction + prompt)
   Dim translation As String = result.GetResult()
 ```
 
