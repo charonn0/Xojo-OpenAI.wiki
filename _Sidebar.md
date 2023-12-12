@@ -6,15 +6,12 @@
       * [AudioTranscription](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.AudioTranscription)
         * [AudioTranslation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.AudioTranslation)
       * [ChatCompletion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion)
-      * [Completion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion)
       * [File](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File)
       * [Image](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image)
       * [Moderation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Moderation)
     * [Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model)
-      * [FineTune](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTune)
     * [OpenAIException](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.OpenAIException)
     * [ChatCompletionData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData)
-    * [FineTuneData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneData)
 ***
 
 * [Examples](https://github.com/charonn0/Xojo-OpenAI/wiki/Examples)
