@@ -36,6 +36,9 @@ Once you have created the initial response, you can continue the conversation in
   ' etc.
 ```
 
+### Image formats
+You may use either Xojo `Picture` objects or URLs to pictures on the Internet. Using URLs will improve performance since the picture data doesn't have to be encoded directly into the request.
+
 ## Methods
 * [GenerateNext](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ImageRecognition.GenerateNext)
 * [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
