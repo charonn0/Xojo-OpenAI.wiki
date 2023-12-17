@@ -4,7 +4,6 @@
 ```realbasic
  Shared Function Create(FileContent As FolderItem, Purpose As String, FileName As String = "") As OpenAI.File
  Shared Function Create(FileContent As MemoryBlock, Purpose As String, FileName As String) As OpenAI.File
- Shared Function Create(FileContent As OpenAI.FineTuneData, FileName As String) As OpenAI.File
 ```
 
 ## Parameters
@@ -22,13 +21,6 @@
 |----|----|-------|
 |FileContent|MemoryBlock|The file content to upload.|
 |Purpose|String|One of the approved purposes for files (currently, only `"fine-tune"` is approved.)|
-|FileName|String|The name of the file being uploaded.|
-
-#### `Create(FineTuneData, String)`
-
-|Name|Type|Comment|
-|----|----|-------|
-|FileContent|[FineTuneData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneData)|The file content to upload.|
 |FileName|String|The name of the file being uploaded.|
 
 ## Return value

@@ -100,44 +100,11 @@ See also the [OpenAI documentation examples page](https://platform.openai.com/ex
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
+  Dim chatlog As New OpenAI.ChatCompletionData
+  chatlog.AddMessage("user", "What is the airspeed velocity of an unladen European swallow?")
   Dim request As New OpenAI.Request
-  request.Prompt = "What is the airspeed velocity of an unladen European swallow?"
-  request.Model = "text-davinci-003"
-  request.Temperature = 0.9
-  request.NumberOfResults = 5
-  request.BestOf = 10
-  request.MaxTokens = 128
-  
-  Dim result As OpenAI.Response = OpenAI.Completion.Create(request)
-  Dim choices() As String
-  For i As Integer = 0 To result.ResultCount - 1
-    choices.Append(result.GetResult(i))
-  Next
-```
-
-# Deprecated endpoint examples
-The following examples are for endpoints which have been or will be deprecated by OpenAI.
-
-## Correct text
-This example uses the [OpenAI.Completion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion) class to correct an English sentence.
-
-```realbasic
-  OpenAI.APIKey = "YOUR API KEY"
-  Dim instruction As String = "Correct this to standard English" ' natural language instructions to AI
-  Dim prompt As String = "This ez uh test uv teh OpenAI AIP"
-  Dim result As OpenAI.Response = OpenAI.Completion.Edit(prompt, instruction)
-  Dim correction As String = result.GetResult()
-```
-
-## Answer questions based on supplied text
-This example uses the [OpenAI.Completion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Completion) class to answer questions based on information provided in a natural language format (such as an encyclopedia article.)
-
-```realbasic
-  OpenAI.APIKey = "YOUR API KEY"
-  Dim request As New OpenAI.Request()
-  request.Model = "text-davinci-003"
-  Dim baleeninfo As String ' the first paragraph of the wikipedia article on baleen whales
-  request.Prompt = "Based on the following text, what are baleen whales?" + EndOfLine.UNIX + EndOfLine.UNIX + baleeninfo
-  Dim result As OpenAI.Response = OpenAI.Completion.Create(request)
+  request.Model = "gpt-4"
+  request.Messages = chatlog
+  Dim result As OpenAI.Response = OpenAI.ChatCompletion.Create(request)
   Dim answer As String = result.GetResult()
 ```

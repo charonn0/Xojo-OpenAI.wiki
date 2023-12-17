@@ -14,11 +14,12 @@ Most properties are not valid for all endpoints. Refer to the [OpenAI documentat
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
+  Dim chatlog As New OpenAI.ChatCompletionData
+  chatlog.AddMessage("user", "What is the airspeed velocity of an unladen European swallow?")
   Dim request As New OpenAI.Request
-  request.Model = "text-davinci-003"
-  request.MaxTokens = 60
-  request.Prompt = "What is the airspeed velocity of an unladen European swallow?"
-  Dim result As OpenAI.Response = OpenAI.Completion.Create(request)
+  request.Model = "gpt-4"
+  request.Messages = chatlog
+  Dim result As OpenAI.Response = OpenAI.ChatCompletion.Create(request)
   Dim answer As String = result.GetResult()
 ```
 
