@@ -41,6 +41,18 @@ Once you have created the initial response, you can continue the conversation in
   ' etc.
 ```
 
+You can include more than one image in a single request by using an array:
+
+```realbasic
+  OpenAI.APIKey = "YOUR KEY HERE"
+  Dim urls() As String
+  urls.Append("https://upload.wikimedia.org/wikipedia/commons/9/99/Aerial_view_of_the_White_House.jpg")
+  urls.Append("https://upload.wikimedia.org/wikipedia/commons/b/bd/Taj_Mahal%2C_Agra%2C_India_edit3.jpg")
+  Dim response As OpenAI.ImageRecognition = OpenAI.ImageRecognition.Create("Are these photos of the same building?", urls)
+  Dim answer As String = response.GetResult() ' No, the first image is of the White House but the second image is of the Taj Mahal.
+```
+
+
 ### Image formats
 You may use either Xojo `Picture` objects or URLs to pictures on the Internet. Using URLs will improve performance since the picture data doesn't have to be encoded directly into the request.
 
