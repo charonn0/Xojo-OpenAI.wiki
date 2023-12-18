@@ -36,7 +36,7 @@ Once you have created the initial response, you can continue the conversation in
   answer = response.GetResult() ' The camera is facing northward.
   
   response = response.GenerateNext("user",  "Is this a picture of the same building?", url2)
-  answer = response.GetResult() ' No, this is not a picture of the same building. This is a photo of the Taj Mahal, located in Agra, India.
+  answer = response.GetResult() ' No, this is a photo of the Taj Mahal, located in Agra, India.
 
   ' etc.
 ```
