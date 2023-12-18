@@ -26,13 +26,19 @@ Once you have created the initial response, you can continue the conversation in
 
 ```realbasic
   OpenAI.APIKey = "YOUR KEY HERE"
-  Dim url As String = "https://upload.wikimedia.org/wikipedia/commons/9/99/Aerial_view_of_the_White_House.jpg"
-  Dim response As OpenAI.ImageRecognition = OpenAI.ImageRecognition.Create("What is this a photo of?", url)
+  Dim url1 As String = "https://upload.wikimedia.org/wikipedia/commons/9/99/Aerial_view_of_the_White_House.jpg"
+  Dim url2 As String = "https://upload.wikimedia.org/wikipedia/commons/b/bd/Taj_Mahal%2C_Agra%2C_India_edit3.jpg"
+  
+  Dim response As OpenAI.ImageRecognition = OpenAI.ImageRecognition.Create("What is this a photo of?", url1)
   Dim answer As String = response.GetResult() ' This is an aerial photo of the the White House in Washington, DC.
   
   response = response.GenerateNext("user", "What direction is the camera facing?")
   answer = response.GetResult() ' The camera is facing northward.
   
+  response = response.GenerateNext("user",  "Is this a picture of the same building?", url2)
+  Dim answer2 As String = response.GetResult()
+  answer = response.GetResult() ' No, this is not a picture of the same building. This is a photo of the Taj Mahal, located in Agra, India.
+
   ' etc.
 ```
 
