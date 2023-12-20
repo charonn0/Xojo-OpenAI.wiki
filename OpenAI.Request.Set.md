@@ -16,7 +16,7 @@ Sets the specified request parameter. The `KeyName` must exactly match the param
 
 The `KeyValue` must be the correct type and format for the parameter.
 
-This method allows you to set a request parameter value that cannot be set by assigning it to one of this class's properties. For example, some endpoints accept either a single string value or an array of string values for the `input` parameter, but the `Input` class property doesn't accept string arrays. To set an array value for a request parameter, we have to use this method. This method can also be used to set request parameters that don't correspond to a class property.
+This method allows you to set a request parameter value that cannot be set by assigning it to one of this class's properties. For example, some endpoints accept either a single string value or an array of string values for the `input` parameter, but the `Input` class property doesn't accept string arrays. To set an array value for a request parameter, we have to use this method.
 
 ## See also
 * [Request.IsSet](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.IsSet)
