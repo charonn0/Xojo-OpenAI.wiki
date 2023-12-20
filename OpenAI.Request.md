@@ -15,11 +15,12 @@ This example builds a [ChatCompletion](https://github.com/charonn0/Xojo-OpenAI/w
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
-  Dim chatlog As New OpenAI.ChatCompletionData
-  chatlog.AddMessage("user", "What is the airspeed velocity of an unladen European swallow?")
   Dim request As New OpenAI.Request
   request.Model = "gpt-4"
+  Dim chatlog As New OpenAI.ChatCompletionData
+  chatlog.AddMessage("user", "What is the airspeed velocity of an unladen European swallow?")
   request.Messages = chatlog
+ ' the request is now ready to be sent
   Dim result As OpenAI.Response = OpenAI.ChatCompletion.Create(request)
   Dim answer As String = result.GetResult()
 ```
