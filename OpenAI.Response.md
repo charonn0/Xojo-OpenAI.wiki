@@ -39,6 +39,7 @@ This example sends a request to the [`/v1/completions`](https://beta.openai.com/
 * [Model As OpenAI.Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Model)
 * [PromptTokenCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.PromptTokenCount)
 * [ReplyTokenCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ReplyTokenCount)
+* [ResponseFormat](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResponseFormat)
 * [ResultCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultCount)
 * [ResultType As OpenAI.ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultType)
 * [TokenCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.TokenCount)
