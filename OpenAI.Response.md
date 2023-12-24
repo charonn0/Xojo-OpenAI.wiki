@@ -26,6 +26,7 @@ This example sends a request to the [`/v1/completions`](https://beta.openai.com/
 ```
 
 ## Methods
+* [Constructor](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Constructor)
 * [FinishReason](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.FinishReason)
 * [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
 * [GetResultAttribute](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResultAttribute)
