@@ -9,4 +9,4 @@
 A `JSONItem` containing the request payload.
 
 ## Remarks
-_**Internal use only**_. Serializes the request in preparation for transmission.
+Returns the raw JSON for the request in preparation for transmission.
