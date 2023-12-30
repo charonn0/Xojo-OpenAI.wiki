@@ -2,8 +2,8 @@
 
 ## Method signature
 ```realbasic
- Sub Constructor()
+ Sub Constructor(Optional LoadFrom As JSONItem)
 ```
 
 ## Remarks
-Creates a new, blank `Request` object.
+Creates a new, `Request` object. If `LoadFrom` is specified then it will be used to populate the request.
