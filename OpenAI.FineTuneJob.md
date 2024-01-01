@@ -8,6 +8,8 @@
 ## Remarks
 This class represents a fine-tune job that is, has been, or will be run with one of the base AI models. Refer to the OpenAI documentation on the [`/v1/fine_tuning/jobs`](https://platform.openai.com/docs/api-reference/fine-tuning/create) endpoint for further details.
 
+Fine tuning requires the creation of JSONL-formatted training files. Refer to the [FineTuneData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneData) class to generate such files.
+
 ## Example
 This example creates a new fine tuning job using a previously-uploaded JSONL training [File](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File):
 
