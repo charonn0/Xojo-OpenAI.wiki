@@ -2,8 +2,11 @@
 
 ## Property declaration
 ```realbasic
- Dim LogProbabilities As Integer
+ Dim LogProbabilities As Boolean
 ```
 
 ## Remarks
-Include the log probabilities on the specified number of most likely tokens, as well the chosen tokens. For example, if `LogProbabilities` is `5`, the API will return a list of the 5 most likely tokens. The API will always return the `LogProbabilities` of the sampled token, so there may be up to `LogProbabilities + 1` elements in the response.
+Include the log probabilities of most likely tokens, as well the chosen tokens. 
+
+## See also
+* [Request.TopLogProbabilities](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.TopLogProbabilities)

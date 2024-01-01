@@ -49,5 +49,6 @@ Or, calling `Operator_Convert()` with the name of the model:
 
 ## Shared Methods
 * [Count](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Count)
+* [GetModelsForEndpoint](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.GetModelsForEndpoint)
 * [Lookup](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Lookup)
 

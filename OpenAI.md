@@ -12,6 +12,8 @@ Contains all methods, properties, classes, etc. relating to OpenAI.
 ## Classes
 
 * [ChatCompletionData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData)
+* [FineTuneData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneData)
+* [FineTuneJob](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob)
 * [Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model)
 * [OpenAIException](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.OpenAIException)
 * [Response](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response)

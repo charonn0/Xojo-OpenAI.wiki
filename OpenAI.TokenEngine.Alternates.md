@@ -2,7 +2,7 @@
 
 ## Method signature
 ```realbasic
-Function Alternates(TokenIndex As Integer) As String()
+Function Alternates(TokenIndex As Integer) As Dictionary
 ```
 
 ## Parameters
@@ -11,4 +11,4 @@ Function Alternates(TokenIndex As Integer) As String()
 |TokenIndex|Integer|The index of the token to get alternate tokens for.|
 
 ## Return value
-An array of `String` values indicating the alternate tokens.
+A Dictionary of `"string":Double` pairs containing the alternate tokens and their probabilities.
