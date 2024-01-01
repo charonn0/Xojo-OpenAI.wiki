@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Deletes the fine-tuned model.
+Deletes the fine-tuning job.
