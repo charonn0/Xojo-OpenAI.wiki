@@ -12,7 +12,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |FileContent|FolderItem|The file content to upload.|
-|Purpose|String|One of the approved purposes for files (currently, only `"fine-tune"` is approved.)|
+|Purpose|String|One of the approved purposes for files (currently, only `"fine-tune"` or `"assistants"` are approved.)|
 |FileName|String|Optional. The name of the file being uploaded.|
 
 #### `Create(MemoryBlock, String, String)`
@@ -20,7 +20,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |FileContent|MemoryBlock|The file content to upload.|
-|Purpose|String|One of the approved purposes for files (currently, only `"fine-tune"` is approved.)|
+|Purpose|String|One of the approved purposes for files (currently, only `"fine-tune"` or `"assistants"` are approved.)|
 |FileName|String|The name of the file being uploaded.|
 
 ## Return value
