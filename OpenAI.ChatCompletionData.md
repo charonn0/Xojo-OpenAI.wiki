@@ -21,6 +21,7 @@ Messages may be attributed to one of three entities: `"user"`, `"assistant"`, or
 * [Constructor](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.Constructor)
 * [GetMessage](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.GetMessage)
 * [InsertMessage](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.InsertMessage)
+* [Operator_Compare](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.Operator_Compare)
 * [Operator_Convert](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.Operator_Convert)
 * [RemoveMessage](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.RemoveMessage)
 * [Save](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.Save)
