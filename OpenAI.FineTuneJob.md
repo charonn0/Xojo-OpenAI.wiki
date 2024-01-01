@@ -6,15 +6,14 @@
 ```
 
 ## Remarks
-This class represents a fine-tuned version of one of the base AI models. Refer to the OpenAI documentation on the [`/v1/fine-tunes`](https://beta.openai.com/docs/api-reference/fine-tunes) endpoint for further details.
+This class represents a fine-tuned version of one of the base AI models. Refer to the OpenAI documentation on the [`/v1/fine_tuning/jobs`](https://platform.openai.com/docs/api-reference/fine-tuning/create) endpoint for further details.
 
 ## Methods
 * [Cancel](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob.Cancel)
 * [Delete](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob.Delete)
 * [GetResultFile](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob.GetResultFile)
 * [ListEvents](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob.ListEvents)
-* [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.ToString)
-* [Refresh](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Refresh)
+* [Refresh](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob.Refresh)
 
 ## Properties
 * [Created As Date](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob.Created)
