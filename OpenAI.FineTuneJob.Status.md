@@ -2,7 +2,7 @@
 
 ## Property declaration
 ```realbasic
- Status As OpenAI.FineTuneJob.JobStatus ' read-only
+ Dim Status As OpenAI.FineTuneJob.JobStatus ' read-only
 ```
 
 ## Remarks
