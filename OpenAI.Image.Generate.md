@@ -1,4 +1,4 @@
-# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[Image](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image).Generate
+# [OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI).[Image](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image).Generate ([Deprecated](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.Create))
 
 ## Method signatures
 ```realbasic
@@ -23,6 +23,9 @@
 
 ## Return value
 Returns a new instance of `OpenAI.Image` containing the response to the query.
+
+## Remarks
+This method has been deprecated in favor of [Image.Create](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.Create).
 
 ## See also
 * [Image.CreateVariation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.CreateVariation)
