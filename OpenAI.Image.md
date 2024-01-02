@@ -23,9 +23,10 @@ This class represents an API image response. Refer to the OpenAI documentation o
 * [ResultType As OpenAI.ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultType)
 
 ## Shared methods
+* [Create](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.Create)
 * [CreateVariation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.CreateVariation)
 * [Edit](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.Edit)
-* [Generate](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.Generate)
+* [~~Generate~~](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.Generate)
 * [IsValid](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image.IsValid)
 
 ## Shared properties
