@@ -71,7 +71,7 @@ This example uses the [OpenAI.Image](https://github.com/charonn0/Xojo-OpenAI/wik
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
-  Dim result As OpenAI.Response = OpenAI.Image.Generate("A rodent of unusual size")
+  Dim result As OpenAI.Response = OpenAI.Image.Create("A rodent of unusual size")
   Dim p As Picture = result.GetResult()
 ```
 
