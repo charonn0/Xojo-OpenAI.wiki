@@ -18,7 +18,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Prompt|String|A description of the image to generate.|
-|Size|String|Optional. One of: `"1024x1024"`, `"512x512"`, or `"256x256"`|
+|Size|String|Optional. One of: `"256x256"`, `"512x512"`, or `"1024x1024"` for dall-e-2; one of `"1024x1024"`, `"1792x1024"`, or `"1024x1792"` for dall-e-3.|
 |AsURL|Boolean|Optional. If `True` then a URL to the resulting picture is returned instead of the picture itself.|
 
 ## Return value
