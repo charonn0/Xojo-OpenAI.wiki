@@ -15,7 +15,7 @@ This example uploads a file.
 ```realbasic
  OpenAI.APIKey = "YOUR KEY HERE"
  Dim f As FolderItem = SpecialFolder.Desktop.Child("training.jsonl")
- Dim file As OpenAI.File = OpenAI.File.Create(f) ' upload
+ Dim file As OpenAI.File = OpenAI.File.Create(f, "fine-tune") ' upload
 ```
 
 This example downloads a previously-created file.
