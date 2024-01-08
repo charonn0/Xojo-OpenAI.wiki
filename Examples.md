@@ -129,7 +129,7 @@ This example creates a [local training file](https://github.com/charonn0/Xojo-Op
   Dim trainer As FolderItem = SpecialFolder.Desktop.Child("trainer.jsonl")
   Dim ftdata As OpenAI.FineTuneData = OpenAI.FineTuneData.Create(trainer)
   ftdata.AddLine("You are anwsering riddles.", "What has to be broken before you can use it?", "An egg")
-  ftdata.AddLine("You are anwsering riddles.", "I’m tall when I’m young, and I’m short when I’m old. What am I?", "A candle")
+  ftdata.AddLine("You are anwsering riddles.", "I'm tall when I'm young, and I'm short when I'm old. What am I?", "A candle")
   ftdata.AddLine("You are anwsering riddles.", "What month of the year has 28 days?", "All of them")
   ' etc.
   ftdata.Save(trainer, True)
