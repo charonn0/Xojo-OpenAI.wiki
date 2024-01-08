@@ -118,3 +118,36 @@ See also the [OpenAI documentation examples page](https://platform.openai.com/ex
   Dim result As OpenAI.Response = OpenAI.ChatCompletion.Create(request)
   Dim answer As String = result.GetResult()
 ```
+
+## Training a fine-tuned AI model
+This example creates a fine-tuned version of one of the base AI models.
+
+```realbasic
+  OpenAI.APIKey = "YOUR API KEY"
+  
+  ' first, create a local file containing your training lines
+  Dim trainer As FolderItem = SpecialFolder.Desktop.Child("trainer.jsonl")
+  Dim ftdata As OpenAI.FineTuneData = OpenAI.FineTuneData.Create(trainer)
+  ftdata.AddLine("You are anwsering riddles.", "What has to be broken before you can use it?", "An egg")
+  ftdata.AddLine("You are anwsering riddles.", "I’m tall when I’m young, and I’m short when I’m old. What am I?", "A candle")
+  ftdata.AddLine("You are anwsering riddles.", "What month of the year has 28 days?", "All of them")
+  ' etc.
+  ftdata.Save(trainer, True)
+  
+  ' then upload the training file to OpenAI
+  Dim file As OpenAI.File = OpenAI.File.Create(trainer, "fine-tune")
+  
+  ' then create the fine-tuning job
+  Dim basemodel As OpenAI.Model = "gpt-3.5-turbo-1106"
+  Dim tune As OpenAI.FineTuneJob = OpenAI.FineTuneJob.Create(file, basemodel)
+  ' the fine-tune job is now pending. It may take a long time to complete.
+  
+  ' periodically refresh the job to retrieve the current status
+  tune.Refresh()
+  If tune.Status = OpenAI.JobStatus.Succeeded Then
+    ' once the training job has succeeded you can use the trained model in your requests
+    Dim mymodel As OpenAI.Model = tune.FineTunedModel
+    Dim chat As OpenAI.ChatCompletion = OpenAI.ChatCompletion.Create("user", "What month has 28 days?", mymodel)
+    Dim answer As String = chat.GetResult() ' All of them.
+  End If
+```
