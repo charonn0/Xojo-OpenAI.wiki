@@ -7,6 +7,8 @@
  Function GenerateNext(Role As String, Content As String, Image As Picture, MaxTokens As Integer = 300, Model As OpenAI.Model = Nil) As OpenAI.ImageRecognition
  Function GenerateNext(Role As String, Content As String, ImageURLs() As String, MaxTokens As Integer = 300, Model As OpenAI.Model = Nil) As OpenAI.ImageRecognition
  Function GenerateNext(Role As String, Content As String, ImageURL As String, MaxTokens As Integer = 300, Model As OpenAI.Model = Nil) As OpenAI.ImageRecognition
+ Function GenerateNext(Role As String, Content As String, Images() As FolderItem, MaxTokens As Integer = 300, Model As OpenAI.Model = Nil) As OpenAI.ImageRecognition
+ Function GenerateNext(Role As String, Content As String, Image As FolderItem, MaxTokens As Integer = 300, Model As OpenAI.Model = Nil) As OpenAI.ImageRecognition
 ```
 
 ## Parameters
@@ -51,7 +53,25 @@
 |----|----|-------|
 |Role|String|One of "user", "assistant", or "system", identifying the speaker of the message.|
 |Content|String|The message that the speaker is sending to the chat.|
-|ImageURL|Picture array|An image to be interpreted according to the `Content`.|
+|ImageURL|String|An image to be interpreted according to the `Content`.|
+|Model|[Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model)|Optional. An AI model to use for the request. If not specified then `gpt-4-vision-preview` is used.|
+
+#### `GenerateNext(String, String, FolderItem(), Integer, OpenAI.Model)`
+
+|Name|Type|Comment|
+|----|----|-------|
+|Role|String|One of "user", "assistant", or "system", identifying the speaker of the message.|
+|Content|String|The message that the speaker is sending to the chat.|
+|Images|FolderItem array|Two or more images to be interpreted according to the `Content`.|
+|Model|[Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model)|Optional. An AI model to use for the request. If not specified then `gpt-4-vision-preview` is used.|
+
+#### `GenerateNext(String, String, FolderItem, Integer, OpenAI.Model)`
+
+|Name|Type|Comment|
+|----|----|-------|
+|Role|String|One of "user", "assistant", or "system", identifying the speaker of the message.|
+|Content|String|The message that the speaker is sending to the chat.|
+|Image|FolderItem|An image to be interpreted according to the `Content`.|
 |Model|[Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model)|Optional. An AI model to use for the request. If not specified then `gpt-4-vision-preview` is used.|
 
 ## Return value
