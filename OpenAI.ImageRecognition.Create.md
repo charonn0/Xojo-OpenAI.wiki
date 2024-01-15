@@ -7,6 +7,8 @@
  Shared Function Create(Prompt As String, Image As Picture, MaxTokens As Integer = 300, Model As OpenAI.Model = Nil) As OpenAI.ImageRecognition
  Shared Function Create(Prompt As String, ImageURLs() As String, MaxTokens As Integer = 300, Model As OpenAI.Model = Nil) As OpenAI.ImageRecognition
  Shared Function Create(Prompt As String, ImageURL As String, MaxTokens As Integer = 300, Model As OpenAI.Model = Nil) As OpenAI.ImageRecognition
+ Shared Function Create(Prompt As String, Images() As FolderItem, MaxTokens As Integer = 300, Model As OpenAI.Model = Nil) As OpenAI.ImageRecognition
+ Shared Function Create(Prompt As String, Image As FolderItem, MaxTokens As Integer = 300, Model As OpenAI.Model = Nil) As OpenAI.ImageRecognition
 ```
 
 ## Parameters
@@ -49,6 +51,24 @@
 |----|----|-------|
 |Prompt|String|The user's prompt. For example, "what is this a picture of?"|
 |ImageURL|Picture|An image URL to be interpreted according to the `Prompt`.|
+|MaxTokens|Integer|Optional. The maximum number of tokens to consume in the request.|
+|Model|[Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model)|Optional. An AI model to use for the request. If not specified then `gpt-4-vision-preview` is used.|
+
+#### `Create(String, FolderItem(), Integer, OpenAI.Model)`
+
+|Name|Type|Comment|
+|----|----|-------|
+|Prompt|String|The user's prompt. For example, "what is this a picture of?"|
+|Images|FolderItem array|Two or more image files to be interpreted according to the `Prompt`.|
+|MaxTokens|Integer|Optional. The maximum number of tokens to consume in the request.|
+|Model|[Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model)|Optional. An AI model to use for the request. If not specified then `gpt-4-vision-preview` is used.|
+
+#### `Create(String, FolderItem, Integer, OpenAI.Model)`
+
+|Name|Type|Comment|
+|----|----|-------|
+|Prompt|String|The user's prompt. For example, "what is this a picture of?"|
+|Image|FolderItem|An image file to be interpreted according to the `Prompt`.|
 |MaxTokens|Integer|Optional. The maximum number of tokens to consume in the request.|
 |Model|[Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model)|Optional. An AI model to use for the request. If not specified then `gpt-4-vision-preview` is used.|
 
