@@ -57,9 +57,13 @@ You can include more than one image in a single request by using an array:
 You may use either Xojo `Picture` objects or URLs to pictures on the Internet. Using URLs will improve performance since the picture data doesn't have to be encoded directly into the request.
 
 ## Methods
+* [Constructor](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion.Constructor)
 * [GenerateNext](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ImageRecognition.GenerateNext)
 * [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
 * [GetResultRole](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion.GetResultRole)
+* [GetResultAttribute](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResultAttribute)
+* [HasResultAttribute](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.HasResultAttribute)
+* [Operator_Convert](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Operator_Convert)
 * [Tokens](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion.Tokens)
 * [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ToString)
 
