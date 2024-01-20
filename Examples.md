@@ -21,7 +21,7 @@ This example uses the [OpenAI.ImageRecognition](https://github.com/charonn0/Xojo
 ```realbasic
   OpenAI.APIKey = "YOUR KEY HERE"
   Dim url As String = "https://upload.wikimedia.org/wikipedia/commons/9/99/Aerial_view_of_the_White_House.jpg"  
-  Dim response As OpenAI.Response= OpenAI.ImageRecognition.Create("What is this a photo of?", url)
+  Dim response As OpenAI.Response = OpenAI.ImageRecognition.Create("What is this a photo of?", url)
   Dim answer As String = response.GetResult() ' This is an aerial photo of the the White House in Washington, DC.
 ```
 
