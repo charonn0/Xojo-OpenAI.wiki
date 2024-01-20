@@ -14,10 +14,11 @@ Use the `Count()` and `Lookup()` shared methods to list and select from the avai
 Listing and selecting from available models:
 ```realbasic
  ' using Count() and Lookup() to find the model you want
- Dim m As OpenAI.Model
+ Dim gpt4 As OpenAI.Model
  For i As Integer = 0 To OpenAI.Model.Count - 1
-   If OpenAI.Model.Lookup(i).ID = "text-davinci-003" Then
-     m = OpenAI.Model.Lookup(i)
+   Dim model As OpenAI.Model = OpenAI.Model.Lookup(i)
+   If model.ID = "gpt-4" Then
+     gpt4 = model
      Exit For
    End If
  Next
@@ -25,7 +26,7 @@ Listing and selecting from available models:
 Or, calling `Operator_Convert()` with the name of the model:
 ```realbasic
  ' converting from the name
- Dim m As OpenAI.Model = "text-davinci-003"
+ Dim gpt4 As OpenAI.Model = "gpt-4"
 ```
 
 ## Methods
