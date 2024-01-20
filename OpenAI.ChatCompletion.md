@@ -70,6 +70,7 @@ Once you have created the initial response, you can continue the conversation in
 * [Created As Date](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Created)
 * [ID As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ID)
 * [Model As OpenAI.Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Model)
+* [OriginalRequest As OpenAI.Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.OriginalRequest)
 * [PromptTokenCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion.PromptTokenCount)
 * [ReplyTokenCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion.ReplyTokenCount)
 * [ResponseFormat As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResponseFormat)
