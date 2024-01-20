@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-This property contains the original request that was used to generated this response, if it is available. 
+This property contains the original request that was used to generate this response, if it is available. 
