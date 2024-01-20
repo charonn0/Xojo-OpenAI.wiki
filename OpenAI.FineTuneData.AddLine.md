@@ -9,7 +9,7 @@ Sub AddLine(SystemPrompt As String, UserPrompt As String, IdealCompletion As Str
 |Name|Type|Comment|
 |----|----|-------|
 |SystemPrompt|String|The system training prompt.|
-|SystemPrompt|String|The user training prompt.|
+|UserPrompt|String|The user training prompt.|
 |IdealCompletion|String|The ideal response given the system and user prompts.|
 
 
