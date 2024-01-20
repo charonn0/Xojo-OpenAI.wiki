@@ -12,6 +12,8 @@ This class represents an API image response. Refer to the OpenAI documentation o
 ## Methods
 * [GetResult](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResult)
 * [GetResultAttribute](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResultAttribute)
+* [HasResultAttribute](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.HasResultAttribute)
+* [Operator_Convert](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Operator_Convert)
 * [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ToString)
 
 ## Properties
