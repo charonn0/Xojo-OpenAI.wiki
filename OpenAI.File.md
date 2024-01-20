@@ -47,6 +47,7 @@ This example deletes a previously-created file.
 * [ID As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ID)
 * [Model As OpenAI.Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Model)
 * [Name As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Name)
+* [OriginalRequest As OpenAI.Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.OriginalRequest)
 * [Purpose As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File.Purpose)
 * [ResultCount As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultCount)
 * [ResultType As OpenAI.ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ResultType)
