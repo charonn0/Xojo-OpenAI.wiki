@@ -6,7 +6,4 @@
 ```
 
 ## Return value
-A JSONItem containing the FineTuneJob.
-
-## Remarks
-Returns the list of events from a running fine-tune job.
+A JSONItem containing a list of events from a running fine-tune job.
