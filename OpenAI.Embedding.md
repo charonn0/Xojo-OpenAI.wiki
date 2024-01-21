@@ -9,6 +9,8 @@
 ## Remarks
 This class represents an API embedding response. Refer to the OpenAI documentation on the [`/v1/embeddings`](https://platform.openai.com/docs/api-reference/embeddings) endpoint for further details.
 
+An embedding is basically a list of numbers generated from a text that can be compared to other lists generated from other texts to determine how similar they are. Once generated you can save/reload an embedding for future comparisons.
+
 ## Example
 This example creates two embeddings and then calculates the distance between them:
 
