@@ -36,7 +36,7 @@ Once the job is created it will take some time before it is finished running. Yo
   End Select
 ```
 
-After the fine-tune job has successfully completed, the resulting fine-tuned [Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model) will be included in the list of AI models you can use:
+After the fine-tune job has successfully completed, the resulting fine-tuned [Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model) will be available for use with any compatible endpoint:
 
 ```realbasic
   OpenAI.APIKey = "YOUR KEY HERE"
@@ -46,7 +46,7 @@ After the fine-tune job has successfully completed, the resulting fine-tuned [Mo
   End If
 ```
 
-Your fine-tuned models will be listed with the other models:
+Fine-tuned models are also listed alongside the base models:
 
 ```realbasic
   OpenAI.APIKey = "YOUR KEY HERE"
