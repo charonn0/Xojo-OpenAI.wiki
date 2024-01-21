@@ -31,6 +31,7 @@ This example creates two embeddings and then calculates the distance between the
 * [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ToString)
 
 ## Properties
+* [Length As Integer](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Embedding.Length)
 * [Model As OpenAI.Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Model)
 * [OriginalRequest As OpenAI.Request](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.OriginalRequest)
 * [Text As String](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Embedding.Text)
