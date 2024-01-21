@@ -22,6 +22,7 @@ Contains all methods, properties, classes, etc. relating to OpenAI.
     * [AudioTranslation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.AudioTranslation)
   * [ChatCompletion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion)
     * [ImageRecognition](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ImageRecognition)
+  * [Embedding](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Embedding)
   * [File](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File)
   * [Image](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Image)
   * [Moderation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Moderation)
