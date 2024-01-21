@@ -27,6 +27,7 @@ This example creates two embeddings and then calculates the distance between the
 * [GetResultAttribute](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.GetResultAttribute)
 * [HasResultAttribute](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.HasResultAttribute)
 * [Operator_Convert](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Operator_Convert)
+* [Operator_Subscript](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Embedding.Operator_Subscript)
 * [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.ToString)
 
 ## Properties
