@@ -10,6 +10,8 @@ This class represents an API request. Set the appropriate properties of this cla
 
 Most properties are not valid for all endpoints. Refer to the [OpenAI documentation](https://platform.openai.com/docs/api-reference/introduction) for the endpoint you're interacting with to determine which properties are mandatory, which are optional, and which are invalid. If a `Request` has invalid properties set then an [exception](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.OpenAIException) will be raised when it gets rejected by the endpoint.
 
+You may encounter situations where you need to set a request parameter that is either not wrapped by one of this class's properties, or where the property doesn't support the datatype you want to set for the parameter. For example, on some endpoints the `Input` parameter can optionally be an array of strings instead of just a single string. In such cases you can use the [Set()](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Request.Set) method to manually set the parameter value. Care must be taken when doing this; the parameter name must be exactly right and the parameter datatype must be something that can be serialized by a JSONItem. 
+
 ## Example
 This example builds a [ChatCompletion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion) request:
 
