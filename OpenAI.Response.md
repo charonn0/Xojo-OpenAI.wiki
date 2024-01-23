@@ -45,6 +45,7 @@ This example sends a request to the [`/v1/completions`](https://beta.openai.com/
 
 ## Shared methods
 * [Create](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.Create)
+* [CreateRaw](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.CreateRaw)
 * [IsValid](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Response.IsValid)
 
 ## Shared properties
