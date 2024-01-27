@@ -6,4 +6,7 @@
 ```
 
 ## Remarks
-Refreshes the job state and other metadata.
+Refreshes the job status and other metadata.
+
+## See also
+* [FineTuneJob.Status](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob.Status)
