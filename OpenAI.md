@@ -32,7 +32,6 @@ Contains all methods, properties, classes, etc. relating to OpenAI.
 ## Enumerations
 * [JobStatus](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.JobStatus)
 * [ResultType](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ResultType)
-* [TokenEstimationMethod](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.TokenEstimationMethod)
 * [ValidationError](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ValidationError)
 
 ## Properties
