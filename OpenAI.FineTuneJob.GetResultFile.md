@@ -12,3 +12,6 @@
 
 ## Return value
 An [OpenAI.File](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File) object representing one of the files created during the fine tune job.
+
+## See also
+* [FineTuneJob.ResultFileCount](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob.ResultFileCount)
