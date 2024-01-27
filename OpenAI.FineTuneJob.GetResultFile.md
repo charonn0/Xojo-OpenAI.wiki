@@ -11,4 +11,4 @@
 |Index|Integer|The index of the file to retrieve.|
 
 ## Return value
-An [OpenAI.File](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File) object representing the requested result file.
+An [OpenAI.File](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File) object representing one of the files created during the fine tune job.
