@@ -10,7 +10,7 @@
 
 |Name|Type|Comment|
 |----|----|-------|
-|ModelName|String|The name of the `FineTuneJob` to retrieve. If no `FineTuneJob` matches the ID then the return value is `Nil`|
+|FineTuneID|String|The ID of the `FineTuneJob` to retrieve. If no `FineTuneJob` matches the ID then the return value is `Nil`|
 
 #### `Lookup(Integer)`
 
@@ -20,7 +20,7 @@
 |Index|Integer|The index of the `FineTuneJob` to retrieve. If the index is invalid then an `OutOfBoundsException` will be raised.|
 
 ## Return value
-Returns a new instance of `OpenAI.FineTuneJob`.
+Returns a new instance of `OpenAI.FineTuneJob` representing the fine tuning job.
 
-## See also
-* [FineTuneJob.Count](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob.Count)
+## Remarks
+Use this method to retrieve jobs that have already been submitted. You can look jobs up by their [ID string](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob.ID), or by their index in conjunction with the [Count](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob.Count) method to iterate over all previously submitted jobs.
