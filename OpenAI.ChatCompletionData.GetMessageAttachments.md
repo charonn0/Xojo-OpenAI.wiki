@@ -11,7 +11,7 @@ Function GetMessageAttachments(Index As Integer) As Variant()
 |Index|Integer|The index of the message to get.|
 
 ## Return value
-An array of zero of more attachment(s) to the message. Attachments may be either String URLs to an image file or Xojo Picture objects.
+An array of zero of more attachments to the message. Attachments may be either String URLs to an image file or Xojo Picture objects.
 
 ## See also
 * [ChatCompletionData.GetMessage](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData.GetMessage)
