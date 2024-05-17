@@ -9,7 +9,7 @@
 ## Remarks
 This class represents an API chat completion response. Refer to the OpenAI documentation on the [`/v1/chat/completions`](https://platform.openai.com/docs/api-reference/chat/create) endpoint for further details.
 
-To generate the AI assistant's first chat response, you pass the user's first chat prompt to the `ChatCompletion.Create` shared method. This will return an instance of `ChatCompletion` containing the response. 
+Pass the user's first chat prompt to the `ChatCompletion.Create` shared method to generate the AI assistant's first chat response. This will return an instance of `ChatCompletion` containing the response. 
 
 Chat conversations are stored as instances of the [ChatCompletionData](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletionData) class. You can review and modify the conversation for any given `ChatCompletion` by referring to its `ChatLog As OpenAI.ChatCompletionData` property. You may also pass an instance of `ChatCompletionData` to the `ChatCompletion.Create` shared method to create a new chat session from an existing conversation.
 
