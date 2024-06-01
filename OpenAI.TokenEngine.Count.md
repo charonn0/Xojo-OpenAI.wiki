@@ -5,4 +5,11 @@
 Dim Count As Integer ' read-only
 ```
 ## Remarks
-The number of tokens in the response.
+This property contains the number of tokens in the response, if that information is available.
+
+
+## Example
+```realbasic
+ Dim reply As OpenAI.ChatCompletion = OpenAI.ChatCompletion.Create(chatlog, "user", "Who won the world series in 2020?")
+ Dim tokencount As Integer = reply.Tokens.Count
+```
