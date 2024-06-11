@@ -120,7 +120,7 @@ See also the [OpenAI documentation examples page](https://platform.openai.com/ex
 ```
 
 ## Training a fine-tuned AI model
-This example creates a [local training file](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneData), [uploads it to OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File), creates a [fine tuning job](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob) with the file and one of the [base AI models](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model), and then uses the resulting fined-tuned model to perform a chat request.
+This example creates a [local training file](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneData), [uploads it to OpenAI](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File), creates a [fine tuning job](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.FineTuneJob) with the file and one of the [base AI models](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model), and then uses the resulting fine-tuned model to perform a chat request.
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
