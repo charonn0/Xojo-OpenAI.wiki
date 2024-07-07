@@ -30,6 +30,8 @@ Or, calling `Operator_Convert()` with the name of the model:
 ```
 
 ## Methods
+* [Delete](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Delete)
+* [Operator_Convert](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.Operator_Convert)
 * [ToString](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model.ToString)
 
 ## Properties
