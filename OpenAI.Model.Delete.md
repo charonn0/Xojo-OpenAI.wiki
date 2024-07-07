@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Deletes the fine-tuned Model. You must be the owner of the model.
+Deletes the Model. You must be the owner of the model.
