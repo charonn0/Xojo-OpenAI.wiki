@@ -12,7 +12,7 @@ Deletes the file from the server.
 This example deletes all of your files!
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   For i As Integer = 0 To OpenAI.File.Count - 1
     Dim file As OpenAI.File = OpenAI.File.Lookup(i)
     file.Delete()
