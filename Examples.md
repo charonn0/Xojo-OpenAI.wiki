@@ -50,17 +50,17 @@ This example uses the [OpenAI.ChatCompletion](https://github.com/charonn0/Xojo-O
 
 ```realbasic
   OpenAI.APIKey = "YOUR API KEY"
-  Dim instruction As String = "Translate this into French: " + EndOfLine.UNIX + EndOfLine.UNIX
-  Dim prompt As String = "Hello, I would like to purchase some matches"
-  Dim result As OpenAI.Response = OpenAI.ChatCompletion.Create("user", instruction + prompt)
-  Dim translation As String = result.GetResult()
+  Dim chatlog As New OpenAI.ChatCompletionData()
+  chatlog.AddMessage("system", "You will be provided with English sentences. Your task is to translate them into French.")
+  Dim reply As OpenAI.ChatCompletion = OpenAI.ChatCompletion.Create(log, "user", "Hello, I would like to purchase some matches.")
+  Dim translation As String = reply.GetResult()
 ```
 
 ## Translate audio
 This example uses the [OpenAI.AudioTranslation](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.AudioTranslation) class to upload an MP3 file for transcription into English text:
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim file As FolderItem = SpecialFolder.Desktop.Child("speech.mp3")
   Dim reply As OpenAI.Response = OpenAI.AudioTranslation.Create(file)
   Dim translation As String = reply.GetResult()
