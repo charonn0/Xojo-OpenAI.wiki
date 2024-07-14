@@ -2,7 +2,7 @@
 This example uses the [OpenAI.ChatCompletion](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ChatCompletion) class to chat with an AI assistant.
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim reply As OpenAI.ChatCompletion = OpenAI.ChatCompletion.Create("user", "Hello, I've come here looking for an argument.")
   Dim chatresult As String = reply.GetResult() ' assistant: No you haven't!
   
@@ -19,7 +19,7 @@ This example uses the [OpenAI.ChatCompletion](https://github.com/charonn0/Xojo-O
 This example uses the [OpenAI.ImageRecognition](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.ImageRecognition) class to ask an AI assistant to identify an image:
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim url As String = "https://upload.wikimedia.org/wikipedia/commons/9/99/Aerial_view_of_the_White_House.jpg"  
   Dim response As OpenAI.Response = OpenAI.ImageRecognition.Create("What is this a photo of?", url)
   Dim answer As String = response.GetResult() ' This is an aerial photo of the the White House in Washington, DC.
@@ -29,7 +29,7 @@ This example uses the [OpenAI.ImageRecognition](https://github.com/charonn0/Xojo
 This example uses the [OpenAI.AudioGeneration](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Audiogeneration) class to generate an MP3 of the AI speaking provided text.
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim txt As String = "This is a test of the OpenAI API. This is only a test. Had this been an actual API call, your API key would have been used instead of the example filler."
   Dim model As OpenAI.Model = "tts-1"
   Dim voice As String = "alloy"
@@ -40,7 +40,7 @@ This example uses the [OpenAI.AudioGeneration](https://github.com/charonn0/Xojo-
 This example uses the [OpenAI.AudioTranscription](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.AudioTranscription) class to upload an MP4 file for transcription into SRT (subtitles) format.
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim file As FolderItem = SpecialFolder.Desktop.Child("speech.mp4")
   Dim subtitles As String = OpenAI.AudioTranscription.CreateRaw(file, "srt")
 ```

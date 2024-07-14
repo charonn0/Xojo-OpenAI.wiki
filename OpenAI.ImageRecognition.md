@@ -16,7 +16,7 @@ Chat conversations are stored as instances of the [ChatCompletionData](https://g
 A chat message may be attributed to one of three entities: `"user"`, `"assistant"`, or `"system"`. However, for image recognition chat sessions you will usually only use `"user"`.
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim url As String = "https://upload.wikimedia.org/wikipedia/commons/9/99/Aerial_view_of_the_White_House.jpg"
   Dim response As OpenAI.ImageRecognition = OpenAI.ImageRecognition.Create("What is this a photo of?", url)
   Dim answer As String = response.GetResult() ' This is an aerial photo of the the White House in Washington, DC.
@@ -25,7 +25,7 @@ A chat message may be attributed to one of three entities: `"user"`, `"assistant
 Once you have created the initial response, you can continue the conversation in context by calling the `GenerateNext()` method. 
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim url1 As String = "https://upload.wikimedia.org/wikipedia/commons/9/99/Aerial_view_of_the_White_House.jpg"
   Dim url2 As String = "https://upload.wikimedia.org/wikipedia/commons/b/bd/Taj_Mahal%2C_Agra%2C_India_edit3.jpg"
   
@@ -44,7 +44,7 @@ Once you have created the initial response, you can continue the conversation in
 You can include more than one image in a single request by using an array:
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim urls() As String
   urls.Append("https://upload.wikimedia.org/wikipedia/commons/9/99/Aerial_view_of_the_White_House.jpg")
   urls.Append("https://upload.wikimedia.org/wikipedia/commons/b/bd/Taj_Mahal%2C_Agra%2C_India_edit3.jpg")

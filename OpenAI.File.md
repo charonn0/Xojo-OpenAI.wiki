@@ -13,7 +13,7 @@ This class represents an API file response. Refer to the OpenAI documentation on
 This example uploads a file.
 
 ```realbasic
- OpenAI.APIKey = "YOUR KEY HERE"
+ OpenAI.APIKey = "YOUR API KEY"
  Dim f As FolderItem = SpecialFolder.Desktop.Child("training.jsonl")
  Dim file As OpenAI.File = OpenAI.File.Create(f, "fine-tune") ' upload
 ```
@@ -21,14 +21,14 @@ This example uploads a file.
 This example downloads a previously-created file.
 
 ```realbasic
- OpenAI.APIKey = "YOUR KEY HERE"
+ OpenAI.APIKey = "YOUR API KEY"
  Dim file As OpenAI.File = OpenAI.File.Lookup(0) ' get the first known file
  Dim content As String = file.GetResult() ' download
 ```
 This example deletes a previously-created file.
 
 ```realbasic
- OpenAI.APIKey = "YOUR KEY HERE"
+ OpenAI.APIKey = "YOUR API KEY"
  Dim file As OpenAI.File = OpenAI.File.Lookup(0) ' get the first known file
  file.Delete()
 ```

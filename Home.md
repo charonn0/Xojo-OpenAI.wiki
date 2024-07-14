@@ -4,7 +4,7 @@
 ## Example
 This example chats with an AI assistant. [**More examples**](https://github.com/charonn0/Xojo-OpenAI/wiki#examples).
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim reply As OpenAI.ChatCompletion = OpenAI.ChatCompletion.Create("user", "Hello, I've come here looking for an argument.")
   Dim chatresult As String = reply.GetResult() ' assistant: No you haven't!
   

@@ -15,7 +15,7 @@ An embedding is basically a list of numbers generated from a text that can be co
 This example creates two embeddings and then calculates the distance between them:
 
 ```realbasic
- OpenAI.APIKey = "YOUR KEY HERE"
+ OpenAI.APIKey = "YOUR API KEY"
  Dim embed1 As OpenAI.Embedding = OpenAI.Embedding.Create("Hello, my name is Alice.", "text-embedding-ada-002")
  Dim embed2 As OpenAI.Embedding = OpenAI.Embedding.Create("Hello, my name is Bob.", "text-embedding-ada-002")
  Dim distance As Double = embed1.DistanceFrom(embed2) ' 0.9008139275638367 (very similar)

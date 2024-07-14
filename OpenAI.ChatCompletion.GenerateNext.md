@@ -22,7 +22,7 @@ Pass the user's next chat message to generate the AI assistant's reply to that m
 This example demonstrates how to use this method to carry on a chat conversation:
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim reply As OpenAI.ChatCompletion = OpenAI.ChatCompletion.Create("user", "Hello, I've come here looking for an argument.")
   Dim chatresult As String = reply.GetResult() ' assistant: No you haven't!
   

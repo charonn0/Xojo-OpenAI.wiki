@@ -13,7 +13,7 @@ This class represents an API audio transcription response. Refer to the OpenAI d
 This example uploads a file for transcription:
 
 ```realbasic
- OpenAI.APIKey = "YOUR KEY HERE"
+ OpenAI.APIKey = "YOUR API KEY"
  Dim file As FolderItem = SpecialFolder.Desktop.Child("speech.mp3")
  Dim reply As OpenAI.Response = OpenAI.AudioTranscription.Create(file)
  Dim transcript As String = reply.GetResult()
@@ -22,7 +22,7 @@ This example uploads a file for transcription:
 This example requests the output in raw SRT (subtitles file) format.
 
 ```realbasic
- OpenAI.APIKey = "YOUR KEY HERE"
+ OpenAI.APIKey = "YOUR API KEY"
  Dim file As FolderItem = SpecialFolder.Desktop.Child("speech.mp3")
  Dim transcript As String = OpenAI.AudioTranscription.CreateRaw(file, "srt")
 ```

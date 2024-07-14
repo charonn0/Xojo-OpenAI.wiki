@@ -14,7 +14,7 @@ Fine tuning requires the creation of JSONL-formatted training files. Refer to th
 This example creates a new fine tuning job using a previously-uploaded JSONL training [File](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.File):
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim trainingfile As OpenAI.File = OpenAI.File.Lookup(0) ' a previously uploaded training file
   Dim basemodel As OpenAI.Model = "gpt-3.5-turbo-1106" ' the model to be trained
   Dim job As OpenAI.FineTuneJob = OpenAI.FineTuneJob.Create(trainingfile, basemodel, "test")
@@ -24,7 +24,7 @@ This example creates a new fine tuning job using a previously-uploaded JSONL tra
 Once the job is created it will take some time before it is finished running. You can check the status of a job by reading its `Status` property. You can retrieve existing jobs by calling the `Lookup()` shared method:
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim job As OpenAI.FineTuneJob = OpenAI.FineTuneJob.Lookup("ftjob-cBiqPrOfW8sLZSSlMI2mLNYX")
   Select Case job.Status
   Case OpenAI.JobStatus.Succeeded
@@ -39,7 +39,7 @@ Once the job is created it will take some time before it is finished running. Yo
 After the fine-tune job has successfully completed, the resulting fine-tuned [Model](https://github.com/charonn0/Xojo-OpenAI/wiki/OpenAI.Model) will be available for use with any compatible endpoint:
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim job As OpenAI.FineTuneJob = OpenAI.FineTuneJob.Lookup("ftjob-cBiqPrOfW8sLZSSlMI2mLNYX")
   If job.Status = OpenAI.JobStatus.Succeeded Then
     Dim modelID As String = job.FineTunedModel.ID ' e.g. "ft:gpt-3.5-turbo-1106:personal:test:8dwvgMxW"
@@ -49,7 +49,7 @@ After the fine-tune job has successfully completed, the resulting fine-tuned [Mo
 Fine-tuned models are also listed alongside the base models:
 
 ```realbasic
-  OpenAI.APIKey = "YOUR KEY HERE"
+  OpenAI.APIKey = "YOUR API KEY"
   Dim m As OpenAI.Model = "ft:gpt-3.5-turbo-1106:personal:test:8dwvgMxW"
   Dim response As OpenAI.ChatCompletion = OpenAI.ChatCompletion.Create("user", "What time is it?", m)
   Dim chatreply As String = response.GetResult()
