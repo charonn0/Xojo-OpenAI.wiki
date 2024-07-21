@@ -52,7 +52,7 @@ This example uses the [OpenAI.ChatCompletion](https://github.com/charonn0/Xojo-O
   OpenAI.APIKey = "YOUR API KEY"
   Dim chatlog As New OpenAI.ChatCompletionData()
   chatlog.AddMessage("system", "You will be provided with English sentences. Your task is to translate them into French.")
-  Dim reply As OpenAI.ChatCompletion = OpenAI.ChatCompletion.Create(log, "user", "Hello, I would like to purchase some matches.")
+  Dim reply As OpenAI.ChatCompletion = OpenAI.ChatCompletion.Create(chatlog, "user", "Hello, I would like to purchase some matches.")
   Dim translation As String = reply.GetResult()
 ```
 
